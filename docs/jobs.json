@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T18:57+00:00",
+ "generated_at": "2026-11-29T19:14+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
   "internship": 311,
@@ -1375,29 +1375,6 @@
    "reason": "Keyword match: research scientist, research. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-14"
-  },
-  {
-   "id": "s-be8360f1-7c9",
-   "company": "TikTok",
-   "title": "Research Engineer New Grad - Realtime Codec Optimizations-Video Codec",
-   "url": "https://lifeattiktok.com/search/7670335888371927349",
-   "locations": [
-    "San Diego, CA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-14",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 27,
-   "reason": "Keyword match: research engineer, research. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-15"
   },
   {
    "id": "s-0b668c4d-84e",
@@ -3422,12 +3399,12 @@
    "first_seen": "2026-09-25"
   },
   {
-   "id": "gh-databricks-8482086002",
+   "id": "gh-databricks-8482037002",
    "company": "Databricks",
    "title": "Systems PhD - Software Engineer ",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482037002",
    "locations": [
-    "Bellevue, Washington; Seattle, Washington"
+    "Mountain View, California; San Francisco, California"
    ],
    "type": "fulltime",
    "category": "",
@@ -3440,7 +3417,7 @@
    "score": 21,
    "reason": "Keyword match: phd, agent, generative ai, ai.",
    "ranked_by": "keywords",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-11-29"
   },
   {
    "id": "s-ce4b0306-3a4",
@@ -4849,30 +4826,6 @@
    "reason": "Keyword match: research. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-03"
-  },
-  {
-   "id": "s-203557a8-567",
-   "company": "General Motors",
-   "title": "Research and Development Intern - Vehicle Health Management",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Vehicle-Health-Management_JR-202622258",
-   "locations": [
-    "Warren, MI"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-30",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 17,
-   "reason": "Keyword match: research. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-31"
   },
   {
    "id": "s-e3c3ec07-903",
@@ -6683,6 +6636,31 @@
    "first_seen": "2026-11-13"
   },
   {
+   "id": "s-42f44307-aff",
+   "company": "Northrop Grumman",
+   "title": "Associate Software Engineer - Pathways",
+   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Boulder/XMLNAME-2027-Associate-Software-Engineer---Pathways---Boulder-CO_R10260171",
+   "locations": [
+    "Boulder, CO"
+   ],
+   "type": "fulltime",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-11-11",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: software engineer. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-11-29"
+  },
+  {
    "id": "s-55e6b934-659",
    "company": "REGENT",
    "title": "Mission Software Engineering Intern",
@@ -8115,29 +8093,6 @@
    "first_seen": "2026-10-24"
   },
   {
-   "id": "s-c5841fde-6bd",
-   "company": "Waymo",
-   "title": "Field Safety Engineer",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8248373",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-14",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 14,
-   "reason": "Keyword match: safety. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-15"
-  },
-  {
    "id": "s-e93466ad-f96",
    "company": "TRC Companies",
    "title": "Safety Intern",
@@ -8736,27 +8691,6 @@
    "reason": "Keyword match: applied scientist, machine learning.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": "s-f3ce032f-3da",
-   "company": "Northrop Grumman",
-   "title": "Artificial Intelligence/Machine Learning Engineer Intern",
-   "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-North-Carolina-Morrisville/XMLNAME-2027-AI-ML-Engineering-Intern---Morrisville-NC_R10261585-1",
-   "locations": [
-    "Morrisville, NC"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [],
-   "sponsorship": "Other",
-   "posted": "2026-11-19",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 12,
-   "reason": "Keyword match: machine learning, artificial intelligence.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-28"
   },
   {
    "id": "s-b4b8cdbd-850",
@@ -9583,6 +9517,73 @@
    "reason": "Keyword match: software engineer, backend.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-19"
+  },
+  {
+   "id": "s-e0f7c410-495",
+   "company": "G-Research",
+   "title": "Data Science Intern",
+   "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Data-Science-Internship_R3679",
+   "locations": [
+    "London, UK"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-07-23",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 12,
+   "reason": "Keyword match: data science. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "ab-notion-297b4ece-765",
+   "company": "Notion",
+   "title": "Software Engineer, Growth (Early Career)",
+   "url": "https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f",
+   "locations": [
+    "San Francisco, California"
+   ],
+   "type": "fulltime",
+   "category": "Early Career",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2026-07-06",
+   "description": "WHO WE ARE\n\nNotion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\n\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next featu",
+   "source": "ashby",
+   "focus": "engineering",
+   "score": 12,
+   "reason": "Keyword match: research, agent, ai, software engineer.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "id": "lv-palantir-3531977a-9b2",
+   "company": "Palantir",
+   "title": "Software Engineer, Internship",
+   "url": "https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1",
+   "locations": [
+    "Singapore, Singapore"
+   ],
+   "type": "internship",
+   "category": "Dev",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2026-01-14",
+   "description": "A World-Changing Company\n \nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\n\nThe Role\n \nSoftware Engineers at Palantir build software at scale to transform how organisations around the world use data. As a Software Engineer Intern, you’ll have an opportunity to grow more quickly than you ever envisioned, as you contribute high-quality code directly to Palantir Gotham, Pa",
+   "source": "lever",
+   "focus": "engineering",
+   "score": 12,
+   "reason": "Keyword match: research scientist, research, software engineer, backend.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-11-29"
   }
  ]
 }
