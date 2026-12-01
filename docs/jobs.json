@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29T19:14+00:00",
+ "generated_at": "2026-12-01T00:05+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
-  "internship": 311,
-  "fulltime": 89
+  "internship": 318,
+  "fulltime": 82
  },
  "source_errors": [
   "lever:mistral: HTTP Error 404: Not Found"
@@ -94,30 +94,6 @@
    "reason": "Keyword match: phd, llm, nlp, natural language.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-20"
-  },
-  {
-   "id": "s-572a3070-6f9",
-   "company": "NVIDIA",
-   "title": "Applied Research Scientist Intern - Agentic Biology",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Scientist-Intern--Agentic-Biology---Summer-2027_JR2029307",
-   "locations": [
-    "United States"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-19",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 41,
-   "reason": "Keyword match: research scientist, research, agent, agentic. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-22"
   },
   {
    "id": "s-79ddabd2-cd1",
@@ -375,27 +351,6 @@
    "reason": "Keyword match: phd, research, agent. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-28"
-  },
-  {
-   "id": "gh-pinterest-8140363",
-   "company": "Pinterest",
-   "title": "PhD University Grad Machine Learning Engineer (USA) ",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140363",
-   "locations": [
-    "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US"
-   ],
-   "type": "fulltime",
-   "category": "",
-   "degrees": [],
-   "sponsorship": "",
-   "posted": "2026-10-01",
-   "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It’s Possible. At Pinterest, AI isn't just a featur",
-   "source": "greenhouse",
-   "focus": "research",
-   "score": 33,
-   "reason": "Keyword match: phd, nlp, natural language, research.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-01"
   },
   {
    "id": "s-60e1861c-548",
@@ -662,30 +617,6 @@
    "reason": "Keyword match: research scientist, research, ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
-  },
-  {
-   "id": "s-390edef6-73d",
-   "company": "Ayo Semiconductor",
-   "title": "Machine Learning Researcher",
-   "url": "https://jobs.ashbyhq.com/ayosemi/25ce1f36-356a-4a0e-95e0-24c3babb34ff/application?embed=true",
-   "locations": [
-    "Boston, MA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-25",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 30,
-   "reason": "Keyword match: research, researcher, machine learning. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-26"
   },
   {
    "id": "s-80cca1b4-821",
@@ -1118,12 +1049,12 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "gh-stripe-8328662",
+   "id": "gh-stripe-8328664",
    "company": "Stripe",
    "title": "PhD Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "locations": [
-    "San Francisco, New York City, Seattle"
+    "Toronto"
    ],
    "type": "internship",
    "category": "",
@@ -1136,7 +1067,7 @@
    "score": 28,
    "reason": "Keyword match: phd, large language, language model, research.",
    "ranked_by": "keywords",
-   "first_seen": "2026-11-28"
+   "first_seen": "2026-12-01"
   },
   {
    "id": "s-1f204319-dfd",
@@ -1446,29 +1377,6 @@
    "reason": "Keyword match: phd, research. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-27"
-  },
-  {
-   "id": "s-ef2297ca-14a",
-   "company": "Intel",
-   "title": "Software Research Intern - PhD",
-   "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/Software-Solutions-PhD-Intern-New-2027_JR0287314",
-   "locations": [
-    "Hillsboro, OR"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-09-25",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 27,
-   "reason": "Keyword match: phd, research. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-09-30"
   },
   {
    "id": "s-1563ef12-a5a",
@@ -2223,27 +2131,6 @@
    "first_seen": "2026-10-01"
   },
   {
-   "id": "gh-pinterest-8140219",
-   "company": "Pinterest",
-   "title": "Master's University Grad Machine Learning Engineer 2027 (USA)",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140219",
-   "locations": [
-    "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; New York, NY, US"
-   ],
-   "type": "fulltime",
-   "category": "",
-   "degrees": [],
-   "sponsorship": "",
-   "posted": "2026-10-01",
-   "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It’s Possible. At Pinterest, AI isn't just a featur",
-   "source": "greenhouse",
-   "focus": "engineering",
-   "score": 24,
-   "reason": "Keyword match: nlp, natural language, research, agent.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-01"
-  },
-  {
    "id": "s-d275435a-21e",
    "company": "Waymo",
    "title": "Software Engineer Intern - MS/PhD - Onboard Developer Platform",
@@ -2266,31 +2153,6 @@
    "reason": "Keyword match: phd, software engineer. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-01"
-  },
-  {
-   "id": "s-9f31b43a-95a",
-   "company": "Waymo",
-   "title": "Software Engineer Intern - MS/PhD",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8224729",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-09-23",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 24,
-   "reason": "Keyword match: phd, software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-17"
   },
   {
    "id": "s-e764c6d5-801",
@@ -2533,12 +2395,12 @@
    "first_seen": "2026-09-25"
   },
   {
-   "id": "gh-scaleai-4730862005",
+   "id": "gh-scaleai-4730851005",
    "company": "Scale AI",
    "title": "Software Engineer - New Grad",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730862005",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005",
    "locations": [
-    "London, UK"
+    "Doha, Qatar "
    ],
    "type": "fulltime",
    "category": "",
@@ -2551,7 +2413,7 @@
    "score": 23,
    "reason": "Keyword match: llm, research, agent, agentic.",
    "ranked_by": "keywords",
-   "first_seen": "2026-11-25"
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gh-scaleai-4730845005",
@@ -3399,12 +3261,12 @@
    "first_seen": "2026-09-25"
   },
   {
-   "id": "gh-databricks-8482037002",
+   "id": "gh-databricks-8482086002",
    "company": "Databricks",
    "title": "Systems PhD - Software Engineer ",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482037002",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002",
    "locations": [
-    "Mountain View, California; San Francisco, California"
+    "Bellevue, Washington; Seattle, Washington"
    ],
    "type": "fulltime",
    "category": "",
@@ -3417,7 +3279,30 @@
    "score": 21,
    "reason": "Keyword match: phd, agent, generative ai, ai.",
    "ranked_by": "keywords",
-   "first_seen": "2026-11-29"
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "s-a9ca75b3-f5b",
+   "company": "Waymo",
+   "title": "Generative Sensor Simulation Intern - PhD",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8414710",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-11-30",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 20,
+   "reason": "Keyword match: phd. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "s-ce4b0306-3a4",
@@ -4163,30 +4048,6 @@
    "first_seen": "2026-10-23"
   },
   {
-   "id": "s-00e04eac-1e5",
-   "company": "Zillow",
-   "title": "Applied Scientist Intern - Economics",
-   "url": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Applied-Scientist--Economics--Intern_P751642-1",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-20",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 18,
-   "reason": "Keyword match: applied scientist. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-28"
-  },
-  {
    "id": "s-1fac2631-0a5",
    "company": "Quora",
    "title": "Full Stack Software Engineer New Grad",
@@ -4462,29 +4323,6 @@
    "reason": "Keyword match: phd, research, researcher, machine learning.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
-  },
-  {
-   "id": "s-eb6c7eef-df8",
-   "company": "Visa",
-   "title": "Software Engineer - Agentic Developer",
-   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W",
-   "locations": [
-    "Denver, CO"
-   ],
-   "type": "fulltime",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-23",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 17,
-   "reason": "Keyword match: agent, agentic, software engineer.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-26"
   },
   {
    "id": "s-64a27bb1-56d",
@@ -5518,30 +5356,6 @@
    "first_seen": "2026-11-28"
   },
   {
-   "id": "s-013f8721-91a",
-   "company": "Ayo Semiconductor",
-   "title": "Machine Learning Engineer",
-   "url": "https://jobs.ashbyhq.com/ayosemi/cc1d3968-2b15-4442-828c-7950077c3a8a/application?embed=true",
-   "locations": [
-    "Boston, MA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-25",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 16,
-   "reason": "Keyword match: machine learning. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-26"
-  },
-  {
    "id": "s-372dccd9-1f3",
    "company": "Qualcomm",
    "title": "Machine Learning Compiler Engineer - Machine Learning Engineering",
@@ -5833,32 +5647,6 @@
    "reason": "Keyword match: machine learning. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-24"
-  },
-  {
-   "id": "s-2eefce09-d54",
-   "company": "Quora",
-   "title": "Machine Learning Engineer New Grad",
-   "url": "https://jobs.ashbyhq.com/quora/40659fe7-545e-4b08-b6d7-2567b18b9ed3/application?embed=true",
-   "locations": [
-    "Remote in USA",
-    "Remote in Canada"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-15",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 16,
-   "reason": "Keyword match: machine learning. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-16"
   },
   {
    "id": "s-342edb51-b68",
@@ -6339,6 +6127,29 @@
    "reason": "Keyword match: llm, agent, ml, ai.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-a0e15362-136",
+   "company": "ASML",
+   "title": "AI & Computational Science Intern",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--AI---Computational-Science--Virtual-Source_J-00359008",
+   "locations": [
+    "San Diego, CA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-11-30",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
   },
   {
    "id": "s-ad11f524-092",
@@ -7825,27 +7636,6 @@
    "first_seen": "2026-11-26"
   },
   {
-   "id": "s-e3034e06-ce5",
-   "company": "General Motors",
-   "title": "Defense Modeling and Simulation Researcher",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Entry-Level---Defense-Lab-Modeling-and-Simulation-Researcher_JR-202624677",
-   "locations": [
-    "Warren, MI"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [],
-   "sponsorship": "Other",
-   "posted": "2026-11-23",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 14,
-   "reason": "Keyword match: research, researcher.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-28"
-  },
-  {
    "id": "s-23c15372-963",
    "company": "Lucid Motors",
    "title": "AI & Data Intern - Applied AI/Machine Learning",
@@ -7868,30 +7658,6 @@
    "reason": "Keyword match: machine learning, ai.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-20"
-  },
-  {
-   "id": "s-2d609f21-b04",
-   "company": "Camping World",
-   "title": "Data Analyst Intern - AI & Machine Learning Focus",
-   "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Chicago-IL/Data-Analyst-Intern_26_09300",
-   "locations": [
-    "Chicago, IL",
-    "Lincolnshire, IL"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-13",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 14,
-   "reason": "Keyword match: machine learning, ai.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-28"
   },
   {
    "id": "s-794be3df-142",
@@ -8299,54 +8065,6 @@
    "first_seen": "2026-11-17"
   },
   {
-   "id": "s-d9e469da-03c",
-   "company": "Graphcore",
-   "title": "Graduate Software Engineer New Grad - AI Compute Libraries & Performance",
-   "url": "https://job-boards.greenhouse.io/graphcore/jobs/8894177002",
-   "locations": [
-    "Bristol, UK"
-   ],
-   "type": "fulltime",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-20",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 13,
-   "reason": "Keyword match: ai, software engineer.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-20"
-  },
-  {
-   "id": "s-4082fdde-4f0",
-   "company": "Graphcore",
-   "title": "Software Engineer New Grad - AI Compute Libraries & Performance",
-   "url": "https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8902321002",
-   "locations": [
-    "Bristol, UK"
-   ],
-   "type": "fulltime",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-20",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 13,
-   "reason": "Keyword match: ai, software engineer.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-29"
-  },
-  {
    "id": "gh-databricks-8843577002",
    "company": "Databricks",
    "title": "Product Design New Grad (2027 Start)",
@@ -8410,27 +8128,6 @@
    "focus": "engineering",
    "score": 13,
    "reason": "Keyword match: phd, ai, software engineer, software development.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-01"
-  },
-  {
-   "id": "gh-pinterest-7838591",
-   "company": "Pinterest",
-   "title": "University Grad Software Engineer 2027 (USA)",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838591",
-   "locations": [
-    "San Francisco, CA, US; Remote, US"
-   ],
-   "type": "fulltime",
-   "category": "",
-   "degrees": [],
-   "sponsorship": "",
-   "posted": "2026-10-01",
-   "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It’s Possible. At Pinterest, AI isn't just a featur",
-   "source": "greenhouse",
-   "focus": "engineering",
-   "score": 13,
-   "reason": "Keyword match: research, ai, software engineer, backend.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-01"
   },
@@ -8987,12 +8684,12 @@
    "first_seen": "2026-11-12"
   },
   {
-   "id": "gh-stripe-8194285",
+   "id": "gh-stripe-8194283",
    "company": "Stripe",
    "title": "PhD Data Scientist, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194285",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194283",
    "locations": [
-    "Toronto"
+    "New York, Seattle, South San Francisco HQ"
    ],
    "type": "internship",
    "category": "",
@@ -9005,7 +8702,7 @@
    "score": 12,
    "reason": "Keyword match: phd, machine learning, data science.",
    "ranked_by": "keywords",
-   "first_seen": "2026-11-26"
+   "first_seen": "2026-12-01"
   },
   {
    "id": "gh-pinterest-8138097",
@@ -9544,6 +9241,36 @@
    "first_seen": "2026-11-29"
   },
   {
+   "id": "s-c630373c-97e",
+   "company": "Capital One",
+   "title": "Data Science Intern",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Current-PhD---Data-Science-Internship---Summer-2027_R244287-1",
+   "locations": [
+    "Cambridge, MA",
+    "SF",
+    "San Jose, CA",
+    "Plano, TX",
+    "McLean, VA",
+    "Richmond, VA",
+    "Chicago, IL",
+    "NYC"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-07-20",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 12,
+   "reason": "Keyword match: data science. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
+  },
+  {
    "id": "ab-notion-297b4ece-765",
    "company": "Notion",
    "title": "Software Engineer, Growth (Early Career)",
@@ -9584,6 +9311,267 @@
    "reason": "Keyword match: research scientist, research, software engineer, backend.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-29"
+  },
+  {
+   "id": "gh-databricks-8133710002",
+   "company": "Databricks",
+   "title": "Software Engineering Intern (2027 Start) - Aarhus",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002",
+   "locations": [
+    "Aarhus, Denmark"
+   ],
+   "type": "internship",
+   "category": "",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2025-08-29",
+   "description": "P-1451 At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. As a Software Engineering Intern, you will join a team of engineers to build features that contribute directly to the Databricks platform. We're hiring across all of our teams, including full stack, backend, infrastructure, sy",
+   "source": "greenhouse",
+   "focus": "engineering",
+   "score": 12,
+   "reason": "Keyword match: agent, ai, software engineer, backend.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "gh-scaleai-4591782005",
+   "company": "Scale AI",
+   "title": "Medical Fellow - Human Frontier Collective",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4591782005",
+   "locations": [
+    "Canada; United Kingdom; United States"
+   ],
+   "type": "fulltime",
+   "category": "",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2025-07-30",
+   "description": "The Human Frontier Collective (HFC) ’s mission is to bring the world's best minds to shape the future of AI – because the future of AI depends not only on powerful models, but on the people who teach them to think. We bring together researchers, academics, and domain leaders across 70+ fields – over 90% of members hold doctorates – to shape how frontier AI systems are built, evaluated, and governed. HFC members have since co-authored published work including SciPredict , PropensityBench , and Professional Reasoning Benchmark . Why join the HFC HFC centers on three core pillars: the network its",
+   "source": "greenhouse",
+   "focus": "research",
+   "score": 12,
+   "reason": "Keyword match: research, researcher, alignment, ml.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "lv-palantir-0a838e66-1ab",
+   "company": "Palantir",
+   "title": "Software Engineer, New Grad - Defense",
+   "url": "https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278",
+   "locations": [
+    "New York, NY"
+   ],
+   "type": "fulltime",
+   "category": "Dev",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2025-06-19",
+   "description": "A World-Changing Company\n \nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\n\nThe Role\n \nSoftware Engineers at Palantir build software at scale to transform how organizations around the world use data. In this role, you’ll have an opportunity to grow more quickly than you ever envisioned as you contribute high-quality code directly to Palantir Gotham: products that are de",
+   "source": "lever",
+   "focus": "engineering",
+   "score": 12,
+   "reason": "Keyword match: research scientist, research, software engineer, backend.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "gh-databricks-7640764002",
+   "company": "Databricks",
+   "title": "Software Engineering Intern (2027 Start) - Belgrade",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002",
+   "locations": [
+    "Belgrade, Serbia"
+   ],
+   "type": "internship",
+   "category": "",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2024-09-27",
+   "description": "P-1340 At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. As a Software Engineering Intern, you will join a team of engineers to build features that contribute directly to the Databricks platform. We're hiring across all of our teams, including full stack, backend, infrastructure, sy",
+   "source": "greenhouse",
+   "focus": "engineering",
+   "score": 12,
+   "reason": "Keyword match: agent, ai, software engineer, backend.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "lv-palantir-2458ba08-de7",
+   "company": "Palantir",
+   "title": "Software Engineer, New Grad",
+   "url": "https://jobs.lever.co/palantir/2458ba08-de79-4e8f-b553-060f9568727e",
+   "locations": [
+    "Singapore, Singapore"
+   ],
+   "type": "fulltime",
+   "category": "Dev",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2024-09-24",
+   "description": "A World-Changing Company\n \nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\n\nThe Role\n \nSoftware Engineers at Palantir build software at scale to transform how organizations around the world use data. In this role, you’ll have an opportunity to grow more quickly than you ever envisioned as you contribute high-quality code directly to Palantir Gotham, Palantir Apollo, or ",
+   "source": "lever",
+   "focus": "engineering",
+   "score": 12,
+   "reason": "Keyword match: research scientist, research, software engineer, backend.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "gh-databricks-6866534002",
+   "company": "Databricks",
+   "title": "Software Engineering Intern (2027 Start) - Amsterdam",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002",
+   "locations": [
+    "Amsterdam, Netherlands"
+   ],
+   "type": "internship",
+   "category": "",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2023-09-01",
+   "description": "P-969 At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. As a Software Engineering Intern, you will join a team of engineers to build features that contribute directly to the Databricks platform. We're hiring across all of our teams, including full stack, backend, infrastructure, sys",
+   "source": "greenhouse",
+   "focus": "engineering",
+   "score": 12,
+   "reason": "Keyword match: agent, ai, software engineer, backend.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "gh-databricks-6866531002",
+   "company": "Databricks",
+   "title": "Software Engineering Intern (2027 Start) - Berlin",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002",
+   "locations": [
+    "Berlin, Germany"
+   ],
+   "type": "internship",
+   "category": "",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2023-09-01",
+   "description": "P-968 At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. As a Software Engineering Intern, you will join a team of engineers to build features that contribute directly to the Databricks platform. We're hiring across all of our teams, including full stack, backend, infrastructure, sys",
+   "source": "greenhouse",
+   "focus": "engineering",
+   "score": 12,
+   "reason": "Keyword match: agent, ai, software engineer, backend.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "s-cd84e473-a1e",
+   "company": "DreamWorks Animation",
+   "title": "Media Tech: Data – AI & Machine Learning Intern",
+   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160650767",
+   "locations": [
+    "NYC"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [],
+   "sponsorship": "Other",
+   "posted": "2026-11-09",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 11,
+   "reason": "Keyword match: machine learning, ai.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "gh-pinterest-8138039",
+   "company": "Pinterest",
+   "title": "Software Engineering Intern 2027 (Toronto)",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
+   "locations": [
+    "Toronto, ON, CA"
+   ],
+   "type": "internship",
+   "category": "",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2026-10-01",
+   "description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other’s unique experiences and embrace the flexibility to do your best work. Creating a career you love? It’s Possible. At Pinterest, AI isn't just a featur",
+   "source": "greenhouse",
+   "focus": "engineering",
+   "score": 11,
+   "reason": "Keyword match: artificial intelligence, ai, software engineer, software development.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "s-555a5129-471",
+   "company": "Waymo",
+   "title": "Human Behavior Analytics Intern - Safety Research",
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8197899",
+   "locations": [
+    "Mountain View, CA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [],
+   "sponsorship": "Other",
+   "posted": "2026-09-14",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 11,
+   "reason": "Keyword match: research, safety.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "s-7d033b9a-bd8",
+   "company": "Navy Federal",
+   "title": "Security Workflow Engineer Intern",
+   "url": "https://fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/nfcu/job/32382",
+   "locations": [
+    "Vienna, VA"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD",
+    "Associate's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-09-09",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 11,
+   "reason": "Keyword match: security. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "s-764212be-a25",
+   "company": "Johns Hopkins Applied Physics Laboratory",
+   "title": "Engineer/Analyst Intern - ISRT and BMC2 Applications",
+   "url": "https://careers.jhuapl.edu/jobs/60678?icims=1&lang=en-us",
+   "locations": [
+    "Laurel, MD"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-11-30",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 10,
+   "reason": "Broad match on role type. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-01"
   }
  ]
 }
