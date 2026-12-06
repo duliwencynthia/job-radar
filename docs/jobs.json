@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05T19:15+00:00",
+ "generated_at": "2026-12-06T19:16+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
-  "internship": 313,
-  "fulltime": 87
+  "internship": 317,
+  "fulltime": 83
  },
  "source_errors": [
   "lever:mistral: HTTP Error 404: Not Found"
@@ -419,6 +419,30 @@
    "reason": "Keyword match: phd, research, ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-24"
+  },
+  {
+   "id": "s-3e95bd83-3d9",
+   "company": "Biohub",
+   "title": "AI Research Scientist Intern",
+   "url": "https://job-boards.greenhouse.io/biohub/jobs/8400682",
+   "locations": [
+    "Redwood City, CA",
+    "NYC"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-11-20",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 32,
+   "reason": "Keyword match: research scientist, research, ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-06"
   },
   {
    "id": "s-94d67853-2e9",
@@ -1069,12 +1093,12 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "gh-stripe-8328664",
+   "id": "gh-stripe-8328662",
    "company": "Stripe",
    "title": "PhD Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
    "locations": [
-    "Toronto"
+    "San Francisco, New York City, Seattle"
    ],
    "type": "internship",
    "category": "",
@@ -1087,7 +1111,7 @@
    "score": 28,
    "reason": "Keyword match: phd, large language, language model, research.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-05"
+   "first_seen": "2026-12-06"
   },
   {
    "id": "s-1f204319-dfd",
@@ -1374,29 +1398,6 @@
    "reason": "Keyword match: research scientist, research. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-24"
-  },
-  {
-   "id": "s-389660f7-4e3",
-   "company": "ByteDance",
-   "title": "Research Scientist",
-   "url": "https://jobs.bytedance.com/en/position/7698902624389482757/detail",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-21",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 27,
-   "reason": "Keyword match: research scientist, research. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-22"
   },
   {
    "id": "s-9e2e7d36-c34",
@@ -1942,30 +1943,6 @@
    "reason": "Keyword match: phd, machine learning. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
-  },
-  {
-   "id": "s-844c1760-dfb",
-   "company": "Orbis Operations",
-   "title": "Research Engineer - AI",
-   "url": "https://job-boards.greenhouse.io/orbisoperations/jobs/4436220009",
-   "locations": [
-    "Remote in USA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-21",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 25,
-   "reason": "Keyword match: research engineer, research, ai.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-25"
   },
   {
    "id": "gh-scaleai-4660340005",
@@ -4140,12 +4117,12 @@
    "first_seen": "2026-11-12"
   },
   {
-   "id": "gh-stripe-8333122",
+   "id": "gh-stripe-8333074",
    "company": "Stripe",
    "title": "Master's Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
    "locations": [
-    "Toronto"
+    "San Francisco, New York City, Seattle"
    ],
    "type": "internship",
    "category": "",
@@ -4158,7 +4135,7 @@
    "score": 18,
    "reason": "Keyword match: large language, language model, research, machine learning.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-06"
   },
   {
    "id": "s-9a3695ac-1a3",
@@ -4463,27 +4440,6 @@
    "reason": "Keyword match: phd, research, researcher, machine learning.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
-  },
-  {
-   "id": "s-bc6d749e-26a",
-   "company": "Preference Model",
-   "title": "Research Fellow - Alignment & Safety",
-   "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true",
-   "locations": [
-    "SF"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [],
-   "sponsorship": "Other",
-   "posted": "2026-12-05",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 17,
-   "reason": "Keyword match: research, alignment, safety.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-05"
   },
   {
    "id": "s-2934ddc8-7ab",
@@ -4874,6 +4830,29 @@
    "reason": "Keyword match: research. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-03"
+  },
+  {
+   "id": "s-e3c3ec07-903",
+   "company": "Toyota Research Institute",
+   "title": "Human Interactive Driving Research Intern - Perception for Driving at the Limits",
+   "url": "https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8/apply",
+   "locations": [
+    "Los Altos, CA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-10-29",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-06"
   },
   {
    "id": "s-07094ae9-493",
@@ -8075,6 +8054,30 @@
    "first_seen": "2026-10-13"
   },
   {
+   "id": "s-35ea42df-d69",
+   "company": "Skyworks",
+   "title": "Audio AI Engineer Intern",
+   "url": "https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors",
+   "locations": [
+    "Hillsboro, OR"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-08-15",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "s-c03b7a2c-d1b",
    "company": "TikTok",
    "title": "Software Engineer Intern - Social Friending",
@@ -8449,33 +8452,6 @@
    "first_seen": "2026-10-28"
   },
   {
-   "id": "s-a06a1856-cdb",
-   "company": "Affirm",
-   "title": "Analyst – Early Career - Full Stack",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8039471003",
-   "locations": [
-    "SF",
-    "Remote in USA",
-    "NYC"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-21",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 14,
-   "reason": "Keyword match: full stack. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-22"
-  },
-  {
    "id": "s-cb0ce8da-b4a",
    "company": "Waabi",
    "title": "Safety Methodologies Intern Co-op",
@@ -8678,30 +8654,6 @@
    ],
    "sponsorship": "Other",
    "posted": "2026-12-04",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 13,
-   "reason": "Keyword match: ai, software engineer.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-05"
-  },
-  {
-   "id": "s-0b03f09e-f8e",
-   "company": "Microsoft",
-   "title": "Software Engineer-Securing AI",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073425",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "type": "fulltime",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-24",
    "description": "",
    "source": "simplify",
    "focus": "engineering",
@@ -9331,12 +9283,12 @@
    "first_seen": "2026-11-12"
   },
   {
-   "id": "gh-stripe-8194285",
+   "id": "gh-stripe-8194283",
    "company": "Stripe",
    "title": "PhD Data Scientist, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194285",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194283",
    "locations": [
-    "Toronto"
+    "New York, Seattle, South San Francisco HQ"
    ],
    "type": "internship",
    "category": "",
@@ -9349,7 +9301,7 @@
    "score": 12,
    "reason": "Keyword match: phd, machine learning, data science.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-06"
   },
   {
    "id": "gh-pinterest-8138097",
@@ -9614,6 +9566,54 @@
    "reason": "Keyword match: data science. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "s-ec44a0f2-7cf",
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern - Creation Platform",
+   "url": "https://lifeattiktok.com/search/7670289874020993285",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-08-05",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 12,
+   "reason": "Keyword match: software engineer, backend.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "s-04eb8758-e0b",
+   "company": "TikTok",
+   "title": "Backend Software Engineer Intern - Product Infrastructure",
+   "url": "https://lifeattiktok.com/search/7667935633764370741",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-08-04",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 12,
+   "reason": "Keyword match: software engineer, backend.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-06"
   }
  ]
 }
