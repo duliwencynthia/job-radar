@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:16+00:00",
+ "generated_at": "2026-12-08T00:31+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
   "internship": 317,
@@ -1093,12 +1093,12 @@
    "first_seen": "2026-11-27"
   },
   {
-   "id": "gh-stripe-8328662",
+   "id": "gh-stripe-8328664",
    "company": "Stripe",
    "title": "PhD Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "locations": [
-    "San Francisco, New York City, Seattle"
+    "Toronto"
    ],
    "type": "internship",
    "category": "",
@@ -1111,7 +1111,7 @@
    "score": 28,
    "reason": "Keyword match: phd, large language, language model, research.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-08"
   },
   {
    "id": "s-1f204319-dfd",
@@ -1142,6 +1142,30 @@
    "reason": "Keyword match: applied scientist, machine learning, reinforcement learning. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-23"
+  },
+  {
+   "id": "s-4a88a9f7-ee2",
+   "company": "Adobe",
+   "title": "Research Scientist New Grad",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "type": "fulltime",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-07",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 27,
+   "reason": "Keyword match: research scientist, research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "s-f7d970b3-642",
@@ -1375,29 +1399,6 @@
    "reason": "Keyword match: research scientist, research. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-27"
-  },
-  {
-   "id": "s-4aad94b7-19e",
-   "company": "ByteDance",
-   "title": "Research Scientist New Grad - Video and Edge - Multimedia Lab",
-   "url": "https://jobs.bytedance.com/en/position/7670374385110599989/detail",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-23",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 27,
-   "reason": "Keyword match: research scientist, research. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-24"
   },
   {
    "id": "s-9e2e7d36-c34",
@@ -2270,6 +2271,29 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-c44d5bae-311",
+   "company": "Together AI",
+   "title": "Research Intern - Frontier Agents",
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238468007",
+   "locations": [
+    "SF"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-09-18",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 24,
+   "reason": "Keyword match: research, agent. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "s-98b66b52-3f0",
    "company": "Google",
    "title": "Software Engineering or Site Reliability Engineering PhD Intern",
@@ -2486,33 +2510,12 @@
    "first_seen": "2026-09-25"
   },
   {
-   "id": "gh-scaleai-4730834005",
-   "company": "Scale AI",
-   "title": "Software Engineering Intern (Summer 2027) ",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730834005",
-   "locations": [
-    "Doha, Qatar "
-   ],
-   "type": "internship",
-   "category": "",
-   "degrees": [],
-   "sponsorship": "",
-   "posted": "2026-09-14",
-   "description": "At Scale, our mission is to develop reliable AI systems for the world's most important decisions. For 10 years, Scale has provided the high-quality data and full-stack technologies that power the world's leading models, and has helped enterprises and governments build, deploy, and oversee AI applications that deliver real impact. We work closely with industry leaders like Meta, Ernst & Young, Mayo Clinic, Time Inc., the Government of Qatar, and U.S. government agencies including the Army and Air Force. Scale's internship is not a side project. Interns own real, shipped work on the same roadmap",
-   "source": "greenhouse",
-   "focus": "engineering",
-   "score": 23,
-   "reason": "Keyword match: llm, research, agent, agentic.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "id": "gh-scaleai-4730862005",
+   "id": "gh-scaleai-4730851005",
    "company": "Scale AI",
    "title": "Software Engineer - New Grad",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730862005",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005",
    "locations": [
-    "London, UK"
+    "Doha, Qatar "
    ],
    "type": "fulltime",
    "category": "",
@@ -2525,7 +2528,28 @@
    "score": 23,
    "reason": "Keyword match: llm, research, agent, agentic.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-03"
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "gh-scaleai-4730845005",
+   "company": "Scale AI",
+   "title": "Software Engineering Intern (Summer 2027) ",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "type": "internship",
+   "category": "",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2026-09-04",
+   "description": "At Scale, our mission is to develop reliable AI systems for the world's most important decisions. For 10 years, Scale has provided the high-quality data and full-stack technologies that power the world's leading models, and has helped enterprises and governments build, deploy, and oversee AI applications that deliver real impact. We work closely with industry leaders like Meta, Ernst & Young, Mayo Clinic, Time Inc., the Government of Qatar, and U.S. government agencies including the Army and Air Force. Scale's internship is not a side project. Interns own real, shipped work on the same roadmap",
+   "source": "greenhouse",
+   "focus": "engineering",
+   "score": 23,
+   "reason": "Keyword match: llm, research, agent, agentic.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "s-31ab487e-bda",
@@ -3092,30 +3116,6 @@
    "first_seen": "2026-09-25"
   },
   {
-   "id": "s-5a7c2b4d-1df",
-   "company": "ONE Finance",
-   "title": "AI Research Intern",
-   "url": "https://jobs.ashbyhq.com/oneapp/84beb108-c04b-42d3-a9ae-9a91210201b7/application?embed=true",
-   "locations": [
-    "United States"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-09-22",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 22,
-   "reason": "Keyword match: research, ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-09-25"
-  },
-  {
    "id": "s-6b159730-985",
    "company": "Waymo",
    "title": "Data Science Intern - PhD",
@@ -3427,12 +3427,12 @@
    "first_seen": "2026-09-25"
   },
   {
-   "id": "gh-databricks-8482037002",
+   "id": "gh-databricks-8482086002",
    "company": "Databricks",
    "title": "Systems PhD - Software Engineer ",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482037002",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002",
    "locations": [
-    "Mountain View, California; San Francisco, California"
+    "Bellevue, Washington; Seattle, Washington"
    ],
    "type": "fulltime",
    "category": "",
@@ -3445,7 +3445,7 @@
    "score": 21,
    "reason": "Keyword match: phd, agent, generative ai, ai.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-04"
+   "first_seen": "2026-12-08"
   },
   {
    "id": "s-adb4c290-c45",
@@ -3573,6 +3573,30 @@
    "reason": "Keyword match: phd. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-18"
+  },
+  {
+   "id": "s-dd1c4a71-23c",
+   "company": "Boston Scientific",
+   "title": "R&D Research Data Science Intern",
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813968810",
+   "locations": [
+    "United States"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-11-17",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 20,
+   "reason": "Keyword match: research, data science. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "s-e58882c1-240",
@@ -3711,6 +3735,29 @@
    "reason": "Keyword match: machine learning, reinforcement learning. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-28"
+  },
+  {
+   "id": "s-16eb930e-0ac",
+   "company": "Intercontinental Exchange",
+   "title": "Agentic AI Data Science Intern",
+   "url": "https://ice.jibeapply.com/jobs/14070?icims=1",
+   "locations": [
+    "Jacksonville, FL"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-10-23",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 20,
+   "reason": "Keyword match: agent, agentic, ai, data science.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "s-0db77cad-762",
@@ -4018,6 +4065,30 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "s-4c2462fa-dc8",
+   "company": "AstraZeneca",
+   "title": "Research and Development Graduate Programme - R&D - Data Sciences & AI",
+   "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958",
+   "locations": [
+    "Cambridge, MA"
+   ],
+   "type": "fulltime",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-07",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 18,
+   "reason": "Keyword match: research, ai, data science.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "s-62b6b873-068",
    "company": "DataVisor",
    "title": "Data Scientist Entry Level - LLMs for Fraud Detection",
@@ -4117,12 +4188,12 @@
    "first_seen": "2026-11-12"
   },
   {
-   "id": "gh-stripe-8333074",
+   "id": "gh-stripe-8333122",
    "company": "Stripe",
    "title": "Master's Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
    "locations": [
-    "San Francisco, New York City, Seattle"
+    "Toronto"
    ],
    "type": "internship",
    "category": "",
@@ -4135,7 +4206,7 @@
    "score": 18,
    "reason": "Keyword match: large language, language model, research, machine learning.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-08"
   },
   {
    "id": "s-9a3695ac-1a3",
@@ -4878,31 +4949,6 @@
    "first_seen": "2026-10-30"
   },
   {
-   "id": "s-935c3dc5-adb",
-   "company": "Qualcomm",
-   "title": "Deep Learning Research Intern - Interim Engineering Intern - Systems",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446721828828",
-   "locations": [
-    "Markham, ON, Canada"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-28",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 17,
-   "reason": "Keyword match: research. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-29"
-  },
-  {
    "id": "s-a0647259-2f8",
    "company": "Assurant",
    "title": "AI and Data Science Intern",
@@ -5279,6 +5325,77 @@
    "reason": "Keyword match: research. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-13"
+  },
+  {
+   "id": "s-464ccc3f-81f",
+   "company": "Together AI",
+   "title": "Research Intern - Model Shaping",
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238466007",
+   "locations": [
+    "SF"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-09-18",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "s-71d40ca7-154",
+   "company": "Together AI",
+   "title": "Systems Research Engineer Intern - GPU Programming",
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238460007",
+   "locations": [
+    "SF"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [],
+   "sponsorship": "Other",
+   "posted": "2026-09-18",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research engineer, research.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "s-0e0fdf41-a92",
+   "company": "Together AI",
+   "title": "Research Intern - Inference",
+   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5238462007",
+   "locations": [
+    "SF"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-09-18",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "s-13c20210-b9d",
@@ -6493,6 +6610,30 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-ac6203c3-ae2",
+   "company": "Robert Bosch Venture Capital",
+   "title": "AI for Embedded System Intern",
+   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165828909",
+   "locations": [
+    "Pittsburgh, PA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-07",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "s-f19abac7-34d",
    "company": "Starfish Space",
    "title": "Software Engineer Intern",
@@ -6567,34 +6708,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "id": "s-b1f05a26-62f",
-   "company": "SpaceX",
-   "title": "AI Tutor – Applied Math",
-   "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8968065002",
-   "locations": [
-    "Remote in India",
-    "Remote in USA",
-    "Remote in UK",
-    "Remote in Australia",
-    "Remote in Canada"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-03",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-03"
-  },
-  {
    "id": "s-90df4d1e-e69",
    "company": "NVIDIA",
    "title": "Applied AI Engineer New Grad - Hardware Infrastructure",
@@ -6645,31 +6758,6 @@
    "first_seen": "2026-12-04"
   },
   {
-   "id": "s-0a3ff0b7-6f7",
-   "company": "Intuitive Surgical",
-   "title": "Software Engineer Intern",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000164668929",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-02",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-02"
-  },
-  {
    "id": "s-fffb6316-7e5",
    "company": "Genentech",
    "title": "Summer Intern - AI for Drug Discovery",
@@ -6709,34 +6797,6 @@
    "category": "AI/ML/Data",
    "degrees": [
     "Bachelor's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-02",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-02"
-  },
-  {
-   "id": "s-a7a8e5e9-179",
-   "company": "SpaceX",
-   "title": "AI Tutor – Math",
-   "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966555002",
-   "locations": [
-    "Remote in India",
-    "Remote in USA",
-    "Remote in UK",
-    "Remote in Australia",
-    "Remote in Canada"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
     "PhD"
    ],
    "sponsorship": "Other",
@@ -7022,31 +7082,6 @@
    "reason": "Keyword match: ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-26"
-  },
-  {
-   "id": "s-049e7c3d-16e",
-   "company": "Genentech",
-   "title": "Software Engineer Intern - Robotics - Lab Automation",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832",
-   "locations": [
-    "South SF"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-23",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-28"
   },
   {
    "id": "s-724d8d28-ef8",
@@ -7361,31 +7396,6 @@
    "reason": "Keyword match: software engineer. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-07"
-  },
-  {
-   "id": "s-46fd3fa6-a27",
-   "company": "NVIDIA",
-   "title": "AI Compiler and Kernel Intern",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Compiler-and-Kernel-Intern---Summer-2027_JR2029220-1",
-   "locations": [
-    "Austin, TX"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-02",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-28"
   },
   {
    "id": "s-12588026-414",
@@ -7800,31 +7810,6 @@
    "first_seen": "2026-10-02"
   },
   {
-   "id": "s-bbe59360-d6e",
-   "company": "RTX",
-   "title": "Software Engineer Intern",
-   "url": "https://globalhr.wd5.myworkdayjobs.com/fr-CA/Private_Posting_No_TMP/job/US-MA-CAMBRIDGE-BBN06--10--50-Moulton-St--MOULTON-B6/Software-Engineer-Intern--Summer-2027----Onsite_01873017",
-   "locations": [
-    "Cambridge, MA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-09-19",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-07"
-  },
-  {
    "id": "s-e0d217d6-794",
    "company": "Honeywell",
    "title": "Software Engineer Co-op",
@@ -8212,6 +8197,54 @@
    "reason": "Keyword match: phd, research, agent, machine learning.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-23"
+  },
+  {
+   "id": "s-8c0bbf30-cc5",
+   "company": "AeroVironment",
+   "title": "Data Analytics and GenAI Intern",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515",
+   "locations": [
+    "Albuquerque, NM"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-07",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 14,
+   "reason": "Keyword match: genai, ai.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "s-9f47ac21-730",
+   "company": "AeroVironment",
+   "title": "Data Analytics and Generative AI Intern",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
+   "locations": [
+    "Simi Valley, CA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-07",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 14,
+   "reason": "Keyword match: generative ai, ai.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "s-d4fc479d-429",
@@ -8639,6 +8672,56 @@
    "first_seen": "2026-11-02"
   },
   {
+   "id": "s-68caa801-ba4",
+   "company": "Microsoft",
+   "title": "Software Engineer Intern - CoreAI",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "locations": [
+    "SF",
+    "Redmond, WA",
+    "NYC"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-07",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 13,
+   "reason": "Keyword match: ai, software engineer.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "s-a205b1c1-786",
+   "company": "Microsoft",
+   "title": "Software Engineering - CoreAI",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114914",
+   "locations": [
+    "United States"
+   ],
+   "type": "fulltime",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-07",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 13,
+   "reason": "Keyword match: ai, software engineer.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "s-b3ab30a1-a79",
    "company": "T-Mobile",
    "title": "Software Engineering AI & Data Intelligence Intern",
@@ -8892,31 +8975,6 @@
    "reason": "Keyword match: ai, software engineer.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
-  },
-  {
-   "id": "s-db837bd3-45b",
-   "company": "Intuitive Surgical",
-   "title": "Product Analytics & Data Science Intern",
-   "url": "https://jobs.smartrecruiters.com/Intuitive/744000164650119",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-01",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 12,
-   "reason": "Keyword match: data science. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-02"
   },
   {
    "id": "s-7dd43831-e7c",
@@ -9497,30 +9555,6 @@
    "first_seen": "2026-11-15"
   },
   {
-   "id": "s-249dfb65-9e2",
-   "company": "TWG Global",
-   "title": "Data Science Intern - SOLT",
-   "url": "https://apply.workable.com/twgai/j/263B34D737/apply",
-   "locations": [
-    "Santa Monica, CA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-09-01",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 12,
-   "reason": "Keyword match: data science. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-16"
-  },
-  {
    "id": "s-27ec0955-4e9",
    "company": "Verkada",
    "title": "Backend Software Engineer Intern",
@@ -9566,54 +9600,6 @@
    "reason": "Keyword match: data science. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-05"
-  },
-  {
-   "id": "s-ec44a0f2-7cf",
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern - Creation Platform",
-   "url": "https://lifeattiktok.com/search/7670289874020993285",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-08-05",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 12,
-   "reason": "Keyword match: software engineer, backend.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "s-04eb8758-e0b",
-   "company": "TikTok",
-   "title": "Backend Software Engineer Intern - Product Infrastructure",
-   "url": "https://lifeattiktok.com/search/7667935633764370741",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-08-04",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 12,
-   "reason": "Keyword match: software engineer, backend.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-06"
   }
  ]
 }
