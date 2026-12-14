@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13T02:55+00:00",
+ "generated_at": "2026-12-14T02:28+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
-  "internship": 324,
-  "fulltime": 76
+  "internship": 326,
+  "fulltime": 74
  },
  "source_errors": [
   "lever:mistral: HTTP Error 404: Not Found"
@@ -53,29 +53,6 @@
    "reason": "Keyword match: research engineer, research, agent, machine learning. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-10"
-  },
-  {
-   "id": "s-0774f31a-26b",
-   "company": "TikTok",
-   "title": "Research Scientist Intern - TikTok Search / Generative AI - LLM",
-   "url": "https://lifeattiktok.com/search/7629250876813642037",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-04-17",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 46,
-   "reason": "Keyword match: research scientist, llm, research, generative ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-05"
   },
   {
    "id": "gh-databricks-7011263002",
@@ -307,6 +284,52 @@
    "reason": "Keyword match: research, researcher, generative ai, ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "s-55c29391-747",
+   "company": "TikTok",
+   "title": "Research Scientist Intern-E-commerce Recommendation - LLM Applications",
+   "url": "https://lifeattiktok.com/search/7629188397976586501",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-06-15",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 35,
+   "reason": "Keyword match: research scientist, llm, research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "id": "s-74c89fde-467",
+   "company": "TikTok",
+   "title": "Research Scientist Intern - LLM Applications",
+   "url": "https://lifeattiktok.com/search/7629187524074342709",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-06-15",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 35,
+   "reason": "Keyword match: research scientist, llm, research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "s-810e50c9-00b",
@@ -4390,12 +4413,12 @@
    "first_seen": "2026-11-12"
   },
   {
-   "id": "gh-stripe-8333122",
+   "id": "gh-stripe-8333074",
    "company": "Stripe",
    "title": "Master's Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
    "locations": [
-    "Toronto"
+    "San Francisco, New York City, Seattle"
    ],
    "type": "internship",
    "category": "",
@@ -4408,31 +4431,7 @@
    "score": 18,
    "reason": "Keyword match: large language, language model, research, machine learning.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "s-9a3695ac-1a3",
-   "company": "Amazon",
-   "title": "Applied Scientist - North America Sort Centers - Amazon Transportation Services",
-   "url": "https://amazon.jobs/en/jobs/10592906/applied-scientist-north-america-sort-centers-amazon-transportation-services-north-america-sort-centers-amazon-transportation-services",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-29",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 18,
-   "reason": "Keyword match: applied scientist. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-30"
+   "first_seen": "2026-12-14"
   },
   {
    "id": "s-31aa4212-623",
@@ -4806,6 +4805,27 @@
    "reason": "Keyword match: research. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "s-bc6d749e-26a",
+   "company": "Preference Model",
+   "title": "Research Fellow - Alignment & Safety",
+   "url": "https://jobs.ashbyhq.com/Preference-Model/07bb70fd-6851-4991-9f09-266a4eb44fa4/application?embed=true",
+   "locations": [
+    "SF"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [],
+   "sponsorship": "Other",
+   "posted": "2026-12-05",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research, alignment, safety.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "s-2934ddc8-7ab",
@@ -8460,27 +8480,6 @@
    "first_seen": "2026-12-08"
   },
   {
-   "id": "s-62efb85f-02c",
-   "company": "Intetics",
-   "title": "Field Researcher",
-   "url": "https://apply.workable.com/intetics-2/j/0F641629EC/apply",
-   "locations": [
-    "Detroit, MI"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [],
-   "sponsorship": "Other",
-   "posted": "2026-11-27",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 14,
-   "reason": "Keyword match: research, researcher.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-27"
-  },
-  {
    "id": "s-33e34902-06c",
    "company": "Waymo",
    "title": "Summer Intern - Driver Understanding and Evaluation - Large Model Evaluation",
@@ -8881,6 +8880,31 @@
    "reason": "Keyword match: hci, research, researcher, agent.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-10"
+  },
+  {
+   "id": "s-93b4a798-697",
+   "company": "General Motors",
+   "title": "Software Engineer Intern - AV/AI Platform",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/GM-Automation---Sunnyvale---GM-Automation---Sunnyvale/XMLNAME-2027-Summer-Intern---Software-Engineer--AV-AI-Platform_JR-202621696",
+   "locations": [
+    "Sunnyvale, CA",
+    "Warren, MI"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-10-02",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 13,
+   "reason": "Keyword match: ai, software engineer.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-14"
   },
   {
    "id": "gh-pinterest-8214745",
@@ -9439,12 +9463,12 @@
    "first_seen": "2026-11-12"
   },
   {
-   "id": "gh-stripe-8194285",
+   "id": "gh-stripe-8194283",
    "company": "Stripe",
    "title": "PhD Data Scientist, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8194285",
+   "url": "https://stripe.com/jobs/search?gh_jid=8194283",
    "locations": [
-    "Toronto"
+    "New York, Seattle, South San Francisco HQ"
    ],
    "type": "internship",
    "category": "",
@@ -9457,7 +9481,7 @@
    "score": 12,
    "reason": "Keyword match: phd, machine learning, data science.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-11"
+   "first_seen": "2026-12-14"
   },
   {
    "id": "gh-pinterest-8138097",
@@ -9567,30 +9591,6 @@
     "Master's",
     "PhD",
     "Associate's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-09-15",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 12,
-   "reason": "Keyword match: data science. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "s-c671ab74-606",
-   "company": "AspenTech",
-   "title": "Data Science Intern",
-   "url": "https://aspentech.wd5.myworkdayjobs.com/aspentech/job/Bedford-Massachusetts/Data-Science-Intern---Summer-2027---Bedford--MA_R9459",
-   "locations": [
-    "Bedford, MA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
    ],
    "sponsorship": "Other",
    "posted": "2026-09-15",
