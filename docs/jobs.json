@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T16:46+00:00",
+ "generated_at": "2026-12-19T15:54+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
-  "internship": 323,
-  "fulltime": 77
+  "internship": 322,
+  "fulltime": 78
  },
  "source_errors": [
   "lever:mistral: HTTP Error 404: Not Found"
@@ -310,6 +310,29 @@
    "reason": "Keyword match: research scientist, research, machine learning, ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-4eaa7405-d1a",
+   "company": "University Health Network",
+   "title": "Postdoctoral Researcher - Machine Learning for Multimodal Healthcare Artificial Intelligence",
+   "url": "https://jobs.smartrecruiters.com/UniversityHealthNetwork/744000167959685",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "type": "fulltime",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-18",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 36,
+   "reason": "Keyword match: research, researcher, machine learning, artificial intelligence. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-19"
   },
   {
    "id": "s-bae383be-2f1",
@@ -785,27 +808,6 @@
    "reason": "Keyword match: research engineer, research, ml. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-05"
-  },
-  {
-   "id": "gh-figma-6241542004",
-   "company": "Figma",
-   "title": "PhD Intern, Software Engineer - Interaction Design (2027)",
-   "url": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004",
-   "locations": [
-    "San Francisco, CA • New York, NY"
-   ],
-   "type": "internship",
-   "category": "",
-   "degrees": [],
-   "sponsorship": "",
-   "posted": "2026-11-04",
-   "description": "Figma is growing our team of passionate creatives and builders on a mission to make design accessible to all. Figma’s platform helps teams bring ideas to life—whether you're brainstorming, creating a prototype, translating designs into code, or iterating with AI. From idea to product, Figma empowers teams to streamline workflows, move faster, and work together in real time from anywhere in the world. If you're excited to shape the future of design and collaboration, join us! Figma’s Interaction Design team helps designers express how interactive experiences behave from a single interaction, to",
-   "source": "greenhouse",
-   "focus": "research",
-   "score": 32,
-   "reason": "Keyword match: phd, human-computer, hci, llm.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-04"
   },
   {
    "id": "s-58d142d9-2c5",
@@ -1362,30 +1364,6 @@
    "first_seen": "2026-10-24"
   },
   {
-   "id": "s-2f809092-b7f",
-   "company": "Microsoft",
-   "title": "Researcher Intern - Coreai",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027387",
-   "locations": [
-    "Redmond, WA",
-    "Mountain View, CA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-15",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 29,
-   "reason": "Keyword match: research, researcher, ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-24"
-  },
-  {
    "id": "s-dcfc9399-37e",
    "company": "Waymo",
    "title": "Software Engineering Intern - MS/PhD - Sys Intel & ML",
@@ -1930,29 +1908,6 @@
    "first_seen": "2026-10-31"
   },
   {
-   "id": "s-aa777b1a-9c2",
-   "company": "Saviynt",
-   "title": "Research Scientist Intern",
-   "url": "https://jobs.lever.co/saviynt/183188c3-c043-4f91-b3f0-30ec4961f4c7/apply",
-   "locations": [
-    "Milpitas, CA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-27",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 27,
-   "reason": "Keyword match: research scientist, research. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-27"
-  },
-  {
    "id": "s-9e2e7d36-c34",
    "company": "Field AI",
    "title": "Research Scientist Intern - Robot Learning & Manipulation",
@@ -2451,29 +2406,6 @@
    "first_seen": "2026-09-25"
   },
   {
-   "id": "s-e9147204-344",
-   "company": "Trinzic",
-   "title": "Entry-Level Research Engineer - AI/ML Assurance",
-   "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210",
-   "locations": [
-    "Mountain View, CA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-11",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 25,
-   "reason": "Keyword match: research engineer, research, ml.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-12"
-  },
-  {
    "id": "gh-scaleai-4660340005",
    "company": "Scale AI",
    "title": "Machine Learning Fellow - Human Frontier Collective",
@@ -2631,30 +2563,6 @@
    "reason": "Keyword match: nlp, machine learning. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-06"
-  },
-  {
-   "id": "s-867cac5b-de2",
-   "company": "Figma",
-   "title": "PhD Intern - Software Engineer - Interaction Design",
-   "url": "https://boards.greenhouse.io/figma/jobs/6241542004",
-   "locations": [
-    "SF",
-    "NYC"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-04",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 24,
-   "reason": "Keyword match: phd, software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-05"
   },
   {
    "id": "s-f9299641-0ce",
@@ -3104,6 +3012,31 @@
    "reason": "Keyword match: phd, llm, nlp, research.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-22c02111-66d",
+   "company": "Microsoft",
+   "title": "Research Intern - AI Systems Architecture & Codesign",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
+   "locations": [
+    "Redmond, WA",
+    "Mountain View, CA",
+    "United States"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-18",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 22,
+   "reason": "Keyword match: research, ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-19"
   },
   {
    "id": "s-7ddb3ebe-b2d",
@@ -4010,30 +3943,6 @@
    "first_seen": "2026-10-01"
   },
   {
-   "id": "s-93ae3a0d-e1e",
-   "company": "Rippling",
-   "title": "Machine Learning Software Engineer Intern - Summer 2027",
-   "url": "https://ats.rippling.com/rippling/jobs/f9de04c3-e2c5-41f9-8e46-a0684707f89d",
-   "locations": [
-    "SF"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-09-22",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 21,
-   "reason": "Keyword match: machine learning, software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-09-30"
-  },
-  {
    "id": "s-81859a79-5a0",
    "company": "Lyft",
    "title": "Software Engineer Intern - Machine Learning",
@@ -4081,6 +3990,30 @@
    "reason": "Keyword match: machine learning, ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-68ceae78-92a",
+   "company": "Kira Learning",
+   "title": "AI Research Engineer Intern - Summer",
+   "url": "https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e/application?embed=true",
+   "locations": [
+    "SF",
+    "NYC"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-18",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 20,
+   "reason": "Keyword match: research engineer, research, ai.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-19"
   },
   {
    "id": "s-dd1e02b4-894",
@@ -4421,29 +4354,6 @@
    "reason": "Keyword match: ai, software engineer. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-14"
-  },
-  {
-   "id": "s-0cec02b3-ff6",
-   "company": "ByteDance",
-   "title": "Video/Image AI/ML Software Engineer Graduate - Video and Edge - Multimedia Lab",
-   "url": "https://jobs.bytedance.com/en/position/7704089625815468293/detail",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-03",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 20,
-   "reason": "Keyword match: ml, software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-04"
   },
   {
    "id": "gh-figma-6238015004",
@@ -6951,32 +6861,6 @@
    "first_seen": "2026-12-15"
   },
   {
-   "id": "s-20eef2b5-2b7",
-   "company": "SambaNova Systems",
-   "title": "Machine Learning Engineer New Grad",
-   "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6240725004",
-   "locations": [
-    "Austin, TX",
-    "San Jose, CA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-03",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 16,
-   "reason": "Keyword match: machine learning. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-04"
-  },
-  {
    "id": "s-6fc8c909-a18",
    "company": "Stripe",
    "title": "Machine Learning Engineer Intern",
@@ -7610,6 +7494,79 @@
    "first_seen": "2026-12-18"
   },
   {
+   "id": "s-f60e2f00-5b0",
+   "company": "Tanium",
+   "title": "AI Data Scientist Intern",
+   "url": "https://job-boards.greenhouse.io/tanium/jobs/8176472",
+   "locations": [
+    "Emeryville, CA",
+    "Durham, NC"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-18",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "s-c0cbdd1a-a4c",
+   "company": "Genentech",
+   "title": "Summer Intern: AI for Biology and Translation",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770",
+   "locations": [
+    "SF"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-18",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "s-d91f917d-b78",
+   "company": "Rubrik",
+   "title": "Software Engineer Intern - Summer 2027",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-18",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: software engineer. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "s-9548272f-11c",
    "company": "NVIDIA",
    "title": "Developer Technology Engineer New Grad - AI",
@@ -7660,6 +7617,30 @@
    "reason": "Keyword match: research scientist, research.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "s-4328c9b6-6b3",
+   "company": "Royal Bank of Canada",
+   "title": "Applied AI Scientist - Investment Analytics",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/Applied-AI-Scientist--Investment-Analytics_R-0000194891-2",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "type": "fulltime",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-18",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-19"
   },
   {
    "id": "s-6ef80501-077",
@@ -8248,6 +8229,29 @@
    "reason": "Keyword match: ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-20"
+  },
+  {
+   "id": "s-503772a8-8c8",
+   "company": "Koch Industries",
+   "title": "Software Engineer - AI Agents",
+   "url": "https://koch.avature.net/en_US/careers/JobDetail/197657",
+   "locations": [
+    "Fremont, CA"
+   ],
+   "type": "fulltime",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-11-19",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: agent, ai, software engineer.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-19"
   },
   {
    "id": "s-00fdcfd6-755",
@@ -8957,31 +8961,6 @@
    "first_seen": "2026-09-25"
   },
   {
-   "id": "s-fb049a47-cda",
-   "company": "Capital One",
-   "title": "AI Engineering Intern",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Current-PhD--AI-Engineering-Internship-Program---Summer-2027_R249110-1",
-   "locations": [
-    "San Jose, CA",
-    "McLean, VA",
-    "NYC"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-09-08",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-09-25"
-  },
-  {
    "id": "s-3bf3d7c6-3d8",
    "company": "Two Sigma",
    "title": "Software Engineering Intern - Summer 2027",
@@ -9644,6 +9623,29 @@
    "reason": "Keyword match: agent, ai, software engineer, software development.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-02"
+  },
+  {
+   "id": "s-503a4b9c-d0a",
+   "company": "General Dynamics Information Technology",
+   "title": "AI Software Engineer Associate",
+   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/AI-Software-Engineer-Associate_RQ234312-1",
+   "locations": [
+    "Remote in USA"
+   ],
+   "type": "fulltime",
+   "category": "Software",
+   "degrees": [
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-18",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 13,
+   "reason": "Keyword match: ai, software engineer.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-19"
   }
  ]
 }
