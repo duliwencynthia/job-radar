@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-20T16:09+00:00",
+ "generated_at": "2026-12-21T20:14+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
-  "internship": 322,
-  "fulltime": 78
+  "internship": 325,
+  "fulltime": 75
  },
  "source_errors": [
   "lever:mistral: HTTP Error 404: Not Found"
@@ -310,6 +310,30 @@
    "reason": "Keyword match: research scientist, research, machine learning, ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-e0ff5862-b16",
+   "company": "Motional",
+   "title": "Research Engineer Intern - PhD, Infrastructure",
+   "url": "https://motional.com/open-positions/?gh_jid=8240747003#/8240747003",
+   "locations": [
+    "Boston, MA",
+    "Pittsburgh, PA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-21",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 36,
+   "reason": "Keyword match: research engineer, phd, research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "s-4eaa7405-d1a",
@@ -1434,12 +1458,12 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "gh-stripe-8328662",
+   "id": "gh-stripe-8328664",
    "company": "Stripe",
    "title": "PhD Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "locations": [
-    "San Francisco, New York City, Seattle"
+    "Toronto"
    ],
    "type": "internship",
    "category": "",
@@ -1452,7 +1476,7 @@
    "score": 28,
    "reason": "Keyword match: phd, large language, language model, research.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-20"
+   "first_seen": "2026-12-21"
   },
   {
    "id": "s-1f204319-dfd",
@@ -1483,6 +1507,54 @@
    "reason": "Keyword match: applied scientist, machine learning, reinforcement learning. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-23"
+  },
+  {
+   "id": "s-9c15c10b-a66",
+   "company": "Motional",
+   "title": "Research Engineering Intern - Behaviors",
+   "url": "https://motional.com/open-positions/?gh_jid=8238532003#/8238532003",
+   "locations": [
+    "Boston, MA",
+    "Pittsburgh, PA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-21",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 27,
+   "reason": "Keyword match: research engineer, research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "s-2aba2316-7c4",
+   "company": "Motional",
+   "title": "Research Engineering Intern - Actions, Motion Planning",
+   "url": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003",
+   "locations": [
+    "Boston, MA",
+    "Pittsburgh, PA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-21",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 27,
+   "reason": "Keyword match: research engineer, research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "s-2188f502-8bb",
@@ -2901,25 +2973,25 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "gh-scaleai-4730836005",
+   "id": "gh-scaleai-4730851005",
    "company": "Scale AI",
    "title": "Software Engineer - New Grad",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005",
    "locations": [
-    "San Francisco, CA"
+    "Doha, Qatar "
    ],
    "type": "fulltime",
    "category": "",
    "degrees": [],
    "sponsorship": "",
-   "posted": "2026-09-04",
+   "posted": "2026-09-14",
    "description": "At Scale, our mission is to develop reliable AI systems for the world's most important decisions. For 10 years, Scale has provided the high-quality data and full-stack technologies that power the world's leading models, and has helped enterprises and governments build, deploy, and oversee AI applications that deliver real impact. We work closely with industry leaders like Meta, Ernst & Young, Mayo Clinic, Time Inc., the Government of Qatar, and U.S. government agencies including the Army and Air Force. Every industry is moving AI to the center of operations, but there is still no clear bluepri",
    "source": "greenhouse",
    "focus": "engineering",
    "score": 23,
    "reason": "Keyword match: llm, research, agent, agentic.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-18"
+   "first_seen": "2026-12-21"
   },
   {
    "id": "s-8d32ce9d-b2f",
@@ -3012,6 +3084,29 @@
    "reason": "Keyword match: phd, llm, nlp, research.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-a97ac9c3-9cc",
+   "company": "Genentech",
+   "title": "AI Foundational Research Intern - Multiple Teams",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1",
+   "locations": [
+    "South SF"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-21",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 22,
+   "reason": "Keyword match: research, ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "s-22c02111-66d",
@@ -3990,6 +4085,32 @@
    "reason": "Keyword match: machine learning, ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-5cf23bbd-e52",
+   "company": "State Street",
+   "title": "Software Engineer/AI Engineering Technology Intern",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
+   "locations": [
+    "Boston, MA",
+    "Quincy, MA"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-21",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 20,
+   "reason": "Keyword match: ai, software engineer. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "s-68ceae78-92a",
@@ -5206,6 +5327,27 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-ca70b038-d0d",
+   "company": "Actively AI",
+   "title": "Applied Research Engineer New Grad",
+   "url": "http://www.actively.ai/careers?gh_jid=5516477008",
+   "locations": [
+    "NYC"
+   ],
+   "type": "fulltime",
+   "category": "AI/ML/Data",
+   "degrees": [],
+   "sponsorship": "Other",
+   "posted": "2026-12-20",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research engineer, research.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "s-5b8f718b-3ea",
    "company": "Netflix",
    "title": "Internet Measurement Research Intern - Openconnect Edge & Traffic Control",
@@ -6349,6 +6491,27 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "gh-airbnb-8506861",
+   "company": "Airbnb",
+   "title": "Data Science Intern, Guest & Host (PhD)",
+   "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "type": "internship",
+   "category": "",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2026-12-21",
+   "description": "Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across the globe. Every day, hosts offer unique stays and experiences that make it possible for guests to connect with communities in a more authentic way. The community you will join: Airbnb is seeking a Data Science Intern to join the Guest & Host Data Science team for a summer internship opportunity from May 24, 2027 - August 13, 2027. You will join a collaborative team of data scientists",
+   "source": "greenhouse",
+   "focus": "research",
+   "score": 16,
+   "reason": "Keyword match: phd, machine learning, ai, python.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "s-a026ff30-a5a",
    "company": "RTX",
    "title": "Networking and Machine Learning Research Intern",
@@ -7390,6 +7553,30 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-c207b8d0-851",
+   "company": "Genentech",
+   "title": "AI for Drug Discovery Intern - Small Molecule Team",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Roche-Genentech-AI-for-Drug-Discovery--Small-Molecule-Team_202612-132649-1",
+   "locations": [
+    "South SF"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-21",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "s-811dc095-3d1",
    "company": "Corsair",
    "title": "AI & Automation Intern",
@@ -8302,30 +8489,6 @@
    "reason": "Keyword match: software engineer. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-14"
-  },
-  {
-   "id": "s-f28de8cd-190",
-   "company": "Senseye",
-   "title": "AI Engineer",
-   "url": "https://apply.workable.com/senseye/j/56F6BB2046/apply",
-   "locations": [
-    "Austin, TX"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-12",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-13"
   },
   {
    "id": "s-55e6b934-659",
@@ -9487,165 +9650,6 @@
    "reason": "Keyword match: safety. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-10-24"
-  },
-  {
-   "id": "s-e93466ad-f96",
-   "company": "TRC Companies",
-   "title": "Safety Intern",
-   "url": "https://careers.trccompanies.com/jobs/27074?icims=1",
-   "locations": [
-    "Exton, PA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD",
-    "Associate's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-13",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 14,
-   "reason": "Keyword match: safety. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-14"
-  },
-  {
-   "id": "s-3d67817e-0fd",
-   "company": "Esri",
-   "title": "Software Development Engineer Intern",
-   "url": "https://job-boards.greenhouse.io/studentprogram/jobs/5217883007",
-   "locations": [
-    "Redlands, CA"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-08-25",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 14,
-   "reason": "Keyword match: software development. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-24"
-  },
-  {
-   "id": "ab-notion-3fba1c39-c5c",
-   "company": "Notion",
-   "title": "Software Engineer Intern (Summer 2027)",
-   "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
-   "locations": [
-    "San Francisco, California",
-    "New York, New York"
-   ],
-   "type": "internship",
-   "category": "Early Career",
-   "degrees": [],
-   "sponsorship": "",
-   "posted": "2026-08-14",
-   "description": "WHO WE ARE\n\nNotion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\n\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next featu",
-   "source": "ashby",
-   "focus": "engineering",
-   "score": 14,
-   "reason": "Keyword match: llm, agent, ai, software engineer.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-09-25"
-  },
-  {
-   "id": "ab-notion-e32799d2-8ef",
-   "company": "Notion",
-   "title": "Software Engineer, New Grad (Dec 2026)",
-   "url": "https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816",
-   "locations": [
-    "San Francisco, California"
-   ],
-   "type": "fulltime",
-   "category": "Early Career",
-   "degrees": [],
-   "sponsorship": "",
-   "posted": "2026-08-14",
-   "description": "WHO WE ARE\n\nNotion is the collaborative AI workspace where teams and agents think together https://www.youtube.com/watch?v=vkpYpWfEK5s. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion.\n\n\n\nNotinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next featu",
-   "source": "ashby",
-   "focus": "engineering",
-   "score": 14,
-   "reason": "Keyword match: research, agent, ai, software engineer.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-09-25"
-  },
-  {
-   "id": "s-77ff658e-cab",
-   "company": "ByteDance",
-   "title": "Student Researcher Intern",
-   "url": "https://jobs.bytedance.com/en/position/7623552947364317445/detail",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [],
-   "sponsorship": "Other",
-   "posted": "2026-06-04",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 14,
-   "reason": "Keyword match: research, researcher.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-27"
-  },
-  {
-   "id": "gh-databricks-8133691002",
-   "company": "Databricks",
-   "title": "Software Engineer - New Grad (2027 Start) - Aarhus",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002",
-   "locations": [
-    "Aarhus, Denmark"
-   ],
-   "type": "fulltime",
-   "category": "",
-   "degrees": [],
-   "sponsorship": "",
-   "posted": "2025-08-29",
-   "description": "P-1450 At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. Founded by engineers and dedicated to our customers, we leap at every opportunity to solve technical challenges, from designing next-gen UI/UX for working with data to scaling our services and infrastructure across millions of",
-   "source": "greenhouse",
-   "focus": "engineering",
-   "score": 14,
-   "reason": "Keyword match: agent, ai, software engineer, software development.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-02"
-  },
-  {
-   "id": "s-503a4b9c-d0a",
-   "company": "General Dynamics Information Technology",
-   "title": "AI Software Engineer Associate",
-   "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/AI-Software-Engineer-Associate_RQ234312-1",
-   "locations": [
-    "Remote in USA"
-   ],
-   "type": "fulltime",
-   "category": "Software",
-   "degrees": [
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-18",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 13,
-   "reason": "Keyword match: ai, software engineer.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-19"
   }
  ]
 }
