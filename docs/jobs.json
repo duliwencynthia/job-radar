@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24T17:44+00:00",
+ "generated_at": "2026-12-25T17:45+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
-  "internship": 323,
-  "fulltime": 77
+  "internship": 322,
+  "fulltime": 78
  },
  "source_errors": [
   "lever:mistral: HTTP Error 404: Not Found"
@@ -240,30 +240,6 @@
    "first_seen": "2026-12-12"
   },
   {
-   "id": "s-ac3e3883-21b",
-   "company": "TikTok",
-   "title": "Research Engineer Intern - Agentic Systems & AI Infrastructure - Generalized Architecture",
-   "url": "https://lifeattiktok.com/search/7667934792727906565",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-08-03",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 39,
-   "reason": "Keyword match: research engineer, research, agent, agentic.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "s-6c1ee26b-247",
    "company": "NVIDIA",
    "title": "Deep Learning Scientist Intern - LLM, Multimodal and Agentic AI",
@@ -479,7 +455,7 @@
   {
    "id": "s-810e50c9-00b",
    "company": "TikTok",
-   "title": "Research Scientist Intern - Nextgen LLM",
+   "title": "Research Scientist Intern - TikTok Recommendation, Nextgen LLM",
    "url": "https://lifeattiktok.com/search/7633668061979543813",
    "locations": [
     "San Jose, CA"
@@ -490,7 +466,7 @@
     "PhD"
    ],
    "sponsorship": "Other",
-   "posted": "2026-04-29",
+   "posted": "2026-06-15",
    "description": "",
    "source": "simplify",
    "focus": "research",
@@ -2848,29 +2824,6 @@
    "first_seen": "2026-09-25"
   },
   {
-   "id": "s-7488c664-80c",
-   "company": "TikTok",
-   "title": "Machine Learning Scientist Intern - Content Ecology - LLM Application",
-   "url": "https://lifeattiktok.com/search/7667933770625599749",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-08-03",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 24,
-   "reason": "Keyword match: llm, machine learning. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "s-bb90d9e5-580",
    "company": "Seagate Technology",
    "title": "Research Intern - ML and Security",
@@ -3197,6 +3150,53 @@
    "reason": "Keyword match: phd, llm, nlp, research.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-4c46b0d1-b14",
+   "company": "IBM",
+   "title": "Microsoft Agentic AI Engineer Intern",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148595",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-25",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 22,
+   "reason": "Keyword match: agent, agentic, ai.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "s-19300c5b-34d",
+   "company": "IBM",
+   "title": "AI Foundations Research Intern - Research Scientist",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827",
+   "locations": [
+    "Cambridge, MA",
+    "San Jose, CA",
+    "Yorktown Heights, NY"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [],
+   "sponsorship": "Other",
+   "posted": "2026-12-25",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 22,
+   "reason": "Keyword match: research scientist, research, ai.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-25"
   },
   {
    "id": "s-a97ac9c3-9cc",
@@ -3864,30 +3864,6 @@
    "first_seen": "2026-09-25"
   },
   {
-   "id": "s-8f05dd2f-bef",
-   "company": "TikTok",
-   "title": "Software Engineer Intern - Agentic Creation-Effect Platform",
-   "url": "https://lifeattiktok.com/search/7668445566565321013",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-08-03",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 22,
-   "reason": "Keyword match: agent, agentic, software engineer.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "s-356b3ff2-59b",
    "company": "Evolve Technology",
    "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
@@ -4053,29 +4029,6 @@
    "reason": "Keyword match: machine learning, ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-15"
-  },
-  {
-   "id": "s-7ee921d4-57c",
-   "company": "Genentech",
-   "title": "Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185",
-   "locations": [
-    "South SF"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-11",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 21,
-   "reason": "Keyword match: generative ai, ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-12"
   },
   {
    "id": "s-40229e74-e44",
@@ -5188,12 +5141,12 @@
    "first_seen": "2026-11-12"
   },
   {
-   "id": "gh-stripe-8333122",
+   "id": "gh-stripe-8333074",
    "company": "Stripe",
    "title": "Master's Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
    "locations": [
-    "Toronto"
+    "San Francisco, New York City, Seattle"
    ],
    "type": "internship",
    "category": "",
@@ -5206,7 +5159,7 @@
    "score": 18,
    "reason": "Keyword match: large language, language model, research, machine learning.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-17"
+   "first_seen": "2026-12-25"
   },
   {
    "id": "s-31aa4212-623",
@@ -5489,6 +5442,98 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-5405ee06-dfe",
+   "company": "IBM",
+   "title": "AI-Native Hardware-Software Co-design Research Intern",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
+   "locations": [
+    "San Jose, CA",
+    "Yorktown Heights, NY"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-25",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "s-4b547dc5-16f",
+   "company": "IBM",
+   "title": "AI Foundations Research Intern - Software Engineer",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307",
+   "locations": [
+    "Cambridge, MA",
+    "San Jose, CA",
+    "Yorktown Heights, NY"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [],
+   "sponsorship": "Other",
+   "posted": "2026-12-25",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research, ai, software engineer.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "s-9d550a03-7d4",
+   "company": "IBM",
+   "title": "Research Scientist",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149735",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "type": "fulltime",
+   "category": "AI/ML/Data",
+   "degrees": [],
+   "sponsorship": "Other",
+   "posted": "2026-12-25",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research scientist, research.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "s-25dc3b6b-70c",
+   "company": "IBM",
+   "title": "Microsoft Agentic AI Engineer Associate",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148597",
+   "locations": [
+    "Toronto, ON, Canada"
+   ],
+   "type": "fulltime",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-25",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 17,
+   "reason": "Keyword match: agent, agentic, ai.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "s-7f2f94a3-67c",
    "company": "Microsoft",
    "title": "Research Intern - Algorithms for Inference Acceleration",
@@ -5764,29 +5809,6 @@
    "reason": "Keyword match: research engineer, research.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-15"
-  },
-  {
-   "id": "s-c98b1162-e77",
-   "company": "Genentech",
-   "title": "Scientific Reasoning & Agents Intern",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-and-Fall-Intern---Scientific-Reasoning---Agents--Prescient-Design_202612-131027",
-   "locations": [
-    "South SF"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-11",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 17,
-   "reason": "Keyword match: agent. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-12"
   },
   {
    "id": "s-fe6d6a59-ab0",
@@ -7694,29 +7716,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "id": "s-df848f9e-ca3",
-   "company": "TikTok",
-   "title": "Machine Learning Scientist Intern",
-   "url": "https://lifeattiktok.com/search/7667934169444485429",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-08-03",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 16,
-   "reason": "Keyword match: machine learning. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "ab-notion-85947779-6b8",
    "company": "Notion",
    "title": "Software Engineer, Early Career (AI)",
@@ -8749,29 +8748,6 @@
    "first_seen": "2026-11-10"
   },
   {
-   "id": "s-48a0be91-2b9",
-   "company": "Shield AI",
-   "title": "Perception Engineer - Multimodal & Embodied AI",
-   "url": "https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b/application?embed=true",
-   "locations": [
-    "San Diego, CA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-10",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-23"
-  },
-  {
    "id": "s-c924f746-7ad",
    "company": "Zoox",
    "title": "Software Engineer Intern - Software Systems",
@@ -9410,31 +9386,6 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "s-c03b7a2c-d1b",
-   "company": "TikTok",
-   "title": "Software Engineer Intern - Social Friending",
-   "url": "https://lifeattiktok.com/search/7667935399050692917",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-08-03",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-05"
-  },
-  {
    "id": "s-254d1c36-2e4",
    "company": "ByteDance",
    "title": "AI Perception Intern - Pico",
@@ -9637,6 +9588,54 @@
    "reason": "Keyword match: research, researcher.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-12"
+  },
+  {
+   "id": "s-8c0bbf30-cc5",
+   "company": "AeroVironment",
+   "title": "Data Analytics and GenAI Intern",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515",
+   "locations": [
+    "Albuquerque, NM"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-07",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 14,
+   "reason": "Keyword match: genai, ai.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "s-9f47ac21-730",
+   "company": "AeroVironment",
+   "title": "Data Analytics and Generative AI Intern",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
+   "locations": [
+    "Simi Valley, CA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-07",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 14,
+   "reason": "Keyword match: generative ai, ai.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-25"
   }
  ]
 }
