@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25T17:45+00:00",
+ "generated_at": "2026-12-26T16:51+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
-  "internship": 322,
-  "fulltime": 78
+  "internship": 324,
+  "fulltime": 76
  },
  "source_errors": [
   "lever:mistral: HTTP Error 404: Not Found"
@@ -567,6 +567,29 @@
    "reason": "Keyword match: research engineer, research, machine learning. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "s-87b0e790-625",
+   "company": "Autodesk",
+   "title": "PhD Research Intern - AI Research",
+   "url": "https://autodesk.eightfold.ai/careers/job/1443153850250",
+   "locations": [
+    "SF"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-25",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 32,
+   "reason": "Keyword match: phd, research, ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
   },
   {
    "id": "s-8e76389a-6a2",
@@ -2545,6 +2568,27 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-3a6d9152-e56",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern - AI & Machine Learning Researcher, Group",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [],
+   "sponsorship": "Other",
+   "posted": "2026-12-26",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 25,
+   "reason": "Keyword match: research, researcher, machine learning, ai.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "gh-scaleai-4660340005",
    "company": "Scale AI",
    "title": "Machine Learning Fellow - Human Frontier Collective",
@@ -2564,6 +2608,29 @@
    "reason": "Keyword match: phd, llm, research, researcher.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-5d50c21a-b86",
+   "company": "Autodesk",
+   "title": "Researcher Intern",
+   "url": "https://autodesk.eightfold.ai/careers/job/1443154034919",
+   "locations": [
+    "NYC"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-25",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 24,
+   "reason": "Keyword match: research, researcher. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
   },
   {
    "id": "s-a3aaac34-990",
@@ -3197,6 +3264,31 @@
    "reason": "Keyword match: research scientist, research, ai.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-25"
+  },
+  {
+   "id": "s-734c39f2-7d6",
+   "company": "Minth Group",
+   "title": "AI Engineer - Embedded Enablement & Agentic AI",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fad4e2be-b8f0-4485-a534-2f571cc6d0cd&jobId=9202134238106_7&requisitionId=9202134238106_7",
+   "locations": [
+    "Wixom, MI"
+   ],
+   "type": "fulltime",
+   "category": "Software",
+   "degrees": [
+    "Master's",
+    "Associate's",
+    "Certificate"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-25",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 22,
+   "reason": "Keyword match: agent, agentic, ai.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
   },
   {
    "id": "s-a97ac9c3-9cc",
@@ -3862,6 +3954,31 @@
    "reason": "Keyword match: research, ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-ef100c6f-6e0",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern - Transportation Safety and Resilience Group",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Transportation-Safety-and-Resilience-(Group-04-42)-MA-02420/1459974600/?ats=successfactors",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-26",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 21,
+   "reason": "Keyword match: research, safety. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
   },
   {
    "id": "s-356b3ff2-59b",
@@ -4774,6 +4891,30 @@
    "first_seen": "2026-12-05"
   },
   {
+   "id": "s-82d4064c-f4c",
+   "company": "SPX Technologies",
+   "title": "Software Engineer Generative AI Intern",
+   "url": "https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors",
+   "locations": [
+    "Elk Grove Village, IL"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-26",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 19,
+   "reason": "Keyword match: generative ai, ai, software engineer.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "s-3bac23c2-132",
    "company": "General Dynamics Information Technology",
    "title": "Artificial Intelligence/Machine Learning Software Development and Engineer Intern",
@@ -5440,6 +5581,128 @@
    "reason": "Keyword match: phd, research, researcher, machine learning.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-c8f9b743-ca6",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern - Systems & Architectures, Group",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Systems-&-Architectures-(Group-03-31)-MA-02420/1434252800/?ats=successfactors",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-26",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "s-3bc9b0e2-14d",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern - Tactical Autonomy Group",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Tactical-Autonomy-(Group-10-03)-MA-02420/1456506000/?ats=successfactors",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-26",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "s-468c9155-947",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Research Program Graduate Intern - Integrated Missile Defense Technology Group",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Graduate-Intern-2027,-Integrated-Missile-Defense-Technology-(Group-03-36)-MA-02420/1439751400/?ats=successfactors",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-26",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "s-1497405f-cff",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Research Program Intern - Multiple Teams",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Software-Engineer-(AIML)-Group-04-47-MA-02420/1441840900/?ats=successfactors",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-26",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "s-6a0fb102-a16",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Postdoctoral Research Fellow - Quantum Technologies",
+   "url": "https://merl.clearcompany.com/careers/jobs/02e5b948-2d83-668a-abec-bac02b2a4b45/apply",
+   "locations": [
+    "Cambridge, MA"
+   ],
+   "type": "fulltime",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-26",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
   },
   {
    "id": "s-5405ee06-dfe",
@@ -6674,6 +6937,30 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-96b68bd5-f19",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Biomedical Image Processing & Machine Learning Co-op",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Biomedical-Image-Processing-&-Machine-Learning-Co-Op,-(Jan-Aug-2027)-Group-02-24-MA-02420/1450626100/?ats=successfactors",
+   "locations": [
+    "Lexington, MA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-26",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 16,
+   "reason": "Keyword match: machine learning. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "s-639b2689-416",
    "company": "Guardant Health",
    "title": "Machine Learning Intern",
@@ -7737,6 +8024,77 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-64c4ad22-308",
+   "company": "Lam Research",
+   "title": "Computational Software Engineering Intern",
+   "url": "https://opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800/?ats=successfactors",
+   "locations": [
+    "Waltham, MA"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-26",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: software engineer. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "s-18fc0209-e9e",
+   "company": "Sephora",
+   "title": "Applied AI & Automation Intern",
+   "url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors",
+   "locations": [
+    "SF"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-26",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "s-53388657-087",
+   "company": "Lam Research",
+   "title": "Computational Software Engineer Intern",
+   "url": "https://lamresearch.eightfold.ai/careers/job/1099557272232",
+   "locations": [
+    "Waltham, MA"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-25",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: software engineer. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "s-5766048d-a36",
    "company": "Siemens",
    "title": "Software Engineer - C++ / Digital Logic Design",
@@ -8231,6 +8589,30 @@
    "reason": "Keyword match: software engineer. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "s-6c2634b3-fa8",
+   "company": "iManage",
+   "title": "Applied AI Intern",
+   "url": "https://job-boards.greenhouse.io/imanage/jobs/4551811009",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-15",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-26"
   },
   {
    "id": "s-5f4c313d-46f",
@@ -9259,383 +9641,6 @@
    "reason": "Keyword match: software engineer. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-04"
-  },
-  {
-   "id": "s-dd44e95b-73e",
-   "company": "Brevan Howard",
-   "title": "Summer Internship Program - Systematic Trading Technology Software Engineer",
-   "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading-Technology-Software-Engineer--New-York_JR101597",
-   "locations": [
-    "NYC"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-09-10",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-09-25"
-  },
-  {
-   "id": "s-3bf3d7c6-3d8",
-   "company": "Two Sigma",
-   "title": "Software Engineering Intern - Summer 2027",
-   "url": "https://twosigma.avature.net/careers/JobDetail/14016",
-   "locations": [
-    "NYC"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-09-08",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-09-25"
-  },
-  {
-   "id": "s-7509a79d-108",
-   "company": "Hermeus",
-   "title": "Software Engineer Intern - Command & Control",
-   "url": "https://jobs.lever.co/hermeus/5b08e2df-c9db-4831-aece-67d89e744796/apply",
-   "locations": [
-    "Atlanta, GA"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-09-03",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-09-25"
-  },
-  {
-   "id": "s-be628885-fde",
-   "company": "NVIDIA",
-   "title": "Software Engineering Intern",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495",
-   "locations": [
-    "Canada",
-    "Santa Clara, CA"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-08-19",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-13"
-  },
-  {
-   "id": "s-35ea42df-d69",
-   "company": "Skyworks",
-   "title": "Audio AI Engineer Intern",
-   "url": "https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/?ats=successfactors",
-   "locations": [
-    "Hillsboro, OR"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-08-15",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "s-254d1c36-2e4",
-   "company": "ByteDance",
-   "title": "AI Perception Intern - Pico",
-   "url": "https://jobs.bytedance.com/en/position/7665457718334425349/detail",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-08-03",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-09-25"
-  },
-  {
-   "id": "s-7e5feb76-9fe",
-   "company": "PDT Partners",
-   "title": "Software Engineer Intern",
-   "url": "https://job-boards.greenhouse.io/pdtpartners/jobs/8077685",
-   "locations": [
-    "NYC"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-07-24",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-09-25"
-  },
-  {
-   "id": "gh-scaleai-4565834005",
-   "company": "Scale AI",
-   "title": "Legal Fellow - Human Frontier Collective",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4565834005",
-   "locations": [
-    "Canada; United Kingdom; United States"
-   ],
-   "type": "fulltime",
-   "category": "",
-   "degrees": [],
-   "sponsorship": "",
-   "posted": "2025-10-09",
-   "description": "The Human Frontier Collective (HFC) ’s mission is to bring the world's best minds to shape the future of AI – because the future of AI depends not only on powerful models, but on the people who teach them to think. We bring together researchers, academics, and domain leaders across 70+ fields – over 90% of members hold doctorates – to shape how frontier AI systems are built, evaluated, and governed. HFC members have since co-authored published work including SciPredict , PropensityBench , and Professional Reasoning Benchmark . Why join the HFC HFC centers on three core pillars: the network its",
-   "source": "greenhouse",
-   "focus": "research",
-   "score": 15,
-   "reason": "Keyword match: llm, research, researcher, alignment.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-09-25"
-  },
-  {
-   "id": "gh-scaleai-4565836005",
-   "company": "Scale AI",
-   "title": "Finance Fellow - Human Frontier Collective",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4565836005",
-   "locations": [
-    "Canada; United Kingdom; United States"
-   ],
-   "type": "fulltime",
-   "category": "",
-   "degrees": [],
-   "sponsorship": "",
-   "posted": "2025-05-17",
-   "description": "The Human Frontier Collective (HFC) ’s mission is to bring the world's best minds to shape the future of AI – because the future of AI depends not only on powerful models, but on the people who teach them to think. We bring together researchers, academics, and domain leaders across 70+ fields – over 90% of members hold doctorates – to shape how frontier AI systems are built, evaluated, and governed. HFC members have since co-authored published work including SciPredict , PropensityBench , and Professional Reasoning Benchmark . Why join the HFC HFC centers on three core pillars: the network its",
-   "source": "greenhouse",
-   "focus": "research",
-   "score": 15,
-   "reason": "Keyword match: phd, research, researcher, alignment.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-23"
-  },
-  {
-   "id": "gh-databricks-6866538002",
-   "company": "Databricks",
-   "title": "Data Science Intern (2027 Start)",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002",
-   "locations": [
-    "Mountain View, California; San Francisco, California"
-   ],
-   "type": "internship",
-   "category": "",
-   "degrees": [],
-   "sponsorship": "",
-   "posted": "2023-08-17",
-   "description": "(P-972) At Databricks, we are passionate about helping data teams solve the world's toughest problems — from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. As a Data Science Intern, you will join the Data team of data scientists and engineers to turn Databricks business and operations data into insights for product design, strategies for customer acquisition/retention, and optim",
-   "source": "greenhouse",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: phd, research, agent, machine learning.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-23"
-  },
-  {
-   "id": "s-c33157ef-8b7",
-   "company": "Civitech",
-   "title": "Researcher",
-   "url": "https://job-boards.greenhouse.io/civitech/jobs/4531059009",
-   "locations": [
-    "Austin, TX",
-    "Remote in USA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [],
-   "sponsorship": "Other",
-   "posted": "2026-12-15",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 14,
-   "reason": "Keyword match: research, researcher.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "s-83f0cf09-1cb",
-   "company": "Royal Bank of Canada",
-   "title": "Machine Learning Software Engineer Co-op - Machine Learning Software Engineer",
-   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1",
-   "locations": [
-    "Toronto, ON, Canada",
-    "Vancouver, BC, Canada"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-14",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 14,
-   "reason": "Keyword match: machine learning, software engineer.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "s-ba04f06e-54e",
-   "company": "Royal Bank of Canada",
-   "title": "Machine Learning Software Engineer Co-op",
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-2",
-   "locations": [
-    "Toronto, ON, Canada",
-    "Vancouver, BC, Canada"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-14",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 14,
-   "reason": "Keyword match: machine learning, software engineer.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-15"
-  },
-  {
-   "id": "s-22b5c73e-f2b",
-   "company": "Intetics",
-   "title": "Field Data Researcher",
-   "url": "https://apply.workable.com/intetics-2/j/C438FAFDBA/apply",
-   "locations": [
-    "Detroit, MI"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [],
-   "sponsorship": "Other",
-   "posted": "2026-12-11",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 14,
-   "reason": "Keyword match: research, researcher.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-12"
-  },
-  {
-   "id": "s-8c0bbf30-cc5",
-   "company": "AeroVironment",
-   "title": "Data Analytics and GenAI Intern",
-   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515",
-   "locations": [
-    "Albuquerque, NM"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-07",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 14,
-   "reason": "Keyword match: genai, ai.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "s-9f47ac21-730",
-   "company": "AeroVironment",
-   "title": "Data Analytics and Generative AI Intern",
-   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513",
-   "locations": [
-    "Simi Valley, CA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-07",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 14,
-   "reason": "Keyword match: generative ai, ai.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-25"
   }
  ]
 }
