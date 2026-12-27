@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:51+00:00",
+ "generated_at": "2026-12-27T17:23+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
   "internship": 324,
@@ -1501,12 +1501,12 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "gh-stripe-8328662",
+   "id": "gh-stripe-8328664",
    "company": "Stripe",
    "title": "PhD Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "locations": [
-    "San Francisco, New York City, Seattle"
+    "Toronto"
    ],
    "type": "internship",
    "category": "",
@@ -1519,7 +1519,7 @@
    "score": 28,
    "reason": "Keyword match: phd, large language, language model, research.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-23"
+   "first_seen": "2026-12-27"
   },
   {
    "id": "s-1f204319-dfd",
@@ -5258,30 +5258,6 @@
    "first_seen": "2026-11-14"
   },
   {
-   "id": "s-6bad01bb-b8d",
-   "company": "Upstart",
-   "title": "Applied Scientist",
-   "url": "https://careers.upstart.com/jobs?gh_jid=8360595",
-   "locations": [
-    "Remote in USA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-11",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 18,
-   "reason": "Keyword match: applied scientist. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-12"
-  },
-  {
    "id": "gh-stripe-8333074",
    "company": "Stripe",
    "title": "Master's Machine Learning Engineer, Intern",
@@ -8024,6 +8000,53 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-898fe374-8d7",
+   "company": "CLEAR",
+   "title": "Conversational AI & Member Experience Intern",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+   "locations": [
+    "NYC"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-27",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: conversational, ai.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "s-466fb522-b3d",
+   "company": "Domino's",
+   "title": "Research Scientist - Experience Intelligence",
+   "url": "https://jobs.smartrecruiters.com/Dominos/744000169020283",
+   "locations": [
+    "Ann Arbor, MI"
+   ],
+   "type": "fulltime",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-27",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 15,
+   "reason": "Keyword match: research scientist, research.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-27"
+  },
+  {
    "id": "s-64c4ad22-308",
    "company": "Lam Research",
    "title": "Computational Software Engineering Intern",
@@ -9616,31 +9639,6 @@
    "reason": "Keyword match: ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
-  },
-  {
-   "id": "s-b399880a-a93",
-   "company": "Xcimer Energy",
-   "title": "Computational and Software Engineering Intern",
-   "url": "https://jobs.lever.co/xcimer/fee9965c-8040-4614-8fd1-10bddfe3b911/apply",
-   "locations": [
-    "Denver, CO"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-09-11",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-04"
   }
  ]
 }
