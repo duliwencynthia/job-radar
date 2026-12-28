@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T17:23+00:00",
+ "generated_at": "2026-12-28T21:30+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
-  "internship": 324,
-  "fulltime": 76
+  "internship": 323,
+  "fulltime": 77
  },
  "source_errors": [
   "lever:mistral: HTTP Error 404: Not Found"
@@ -1189,29 +1189,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "s-33059be7-760",
-   "company": "Genentech",
-   "title": "2027 Summer Intern - Agentic AI for Drug Discovery",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AIBT-CsCoE--Agentic-AI-for-Drug-Discovery-_202612-131832",
-   "locations": [
-    "SF"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-14",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 29,
-   "reason": "Keyword match: agent, agentic, ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-15"
-  },
-  {
    "id": "s-6f8164fb-e64",
    "company": "Atoms",
    "title": "AI Researcher New Grad",
@@ -1501,12 +1478,12 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "gh-stripe-8328664",
+   "id": "gh-stripe-8328662",
    "company": "Stripe",
    "title": "PhD Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
    "locations": [
-    "Toronto"
+    "San Francisco, New York City, Seattle"
    ],
    "type": "internship",
    "category": "",
@@ -1519,7 +1496,7 @@
    "score": 28,
    "reason": "Keyword match: phd, large language, language model, research.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-27"
+   "first_seen": "2026-12-28"
   },
   {
    "id": "s-1f204319-dfd",
@@ -2891,29 +2868,6 @@
    "first_seen": "2026-09-25"
   },
   {
-   "id": "s-bb90d9e5-580",
-   "company": "Seagate Technology",
-   "title": "Research Intern - ML and Security",
-   "url": "https://seagatecareers.com/job/Shakopee-Research-Intern-(Summer-2027),-ML-and-Security-MN/1439286800/?ats=successfactors",
-   "locations": [
-    "Shakopee, MN"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-22",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 23,
-   "reason": "Keyword match: research, ml, security. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-22"
-  },
-  {
    "id": "s-967005eb-f83",
    "company": "Tahoe Therapeutics",
    "title": "Machine Learning Research Intern",
@@ -3217,6 +3171,27 @@
    "reason": "Keyword match: phd, llm, nlp, research.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-cd720946-63c",
+   "company": "IBM",
+   "title": "Research Scientist - AI foundations",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142303",
+   "locations": [
+    "Cambridge, MA"
+   ],
+   "type": "fulltime",
+   "category": "AI/ML/Data",
+   "degrees": [],
+   "sponsorship": "Other",
+   "posted": "2026-12-28",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 22,
+   "reason": "Keyword match: research scientist, research, ai.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-28"
   },
   {
    "id": "s-4c46b0d1-b14",
@@ -4122,30 +4097,6 @@
    "reason": "Keyword match: generative ai, ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": "s-d72ef854-5d8",
-   "company": "Genentech",
-   "title": "Machine Learning Scientist Intern - AI for Drug Discovery - AIDD",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Machine-Learning-Scientist-Intern---AI-for-Drug-Discovery--AIDD-_202612-130852",
-   "locations": [
-    "South SF"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-14",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 21,
-   "reason": "Keyword match: machine learning, ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-15"
   },
   {
    "id": "s-40229e74-e44",
@@ -5258,12 +5209,12 @@
    "first_seen": "2026-11-14"
   },
   {
-   "id": "gh-stripe-8333074",
+   "id": "gh-stripe-8333122",
    "company": "Stripe",
    "title": "Master's Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
    "locations": [
-    "San Francisco, New York City, Seattle"
+    "Toronto"
    ],
    "type": "internship",
    "category": "",
@@ -5276,7 +5227,7 @@
    "score": 18,
    "reason": "Keyword match: large language, language model, research, machine learning.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-25"
+   "first_seen": "2026-12-28"
   },
   {
    "id": "s-31aa4212-623",
@@ -5327,29 +5278,6 @@
    "reason": "Keyword match: phd, llm, research, researcher.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-07"
-  },
-  {
-   "id": "s-c7c17455-a74",
-   "company": "Lyft",
-   "title": "Applied Scientist Intern",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8843341002?gh_jid=8843341002",
-   "locations": [
-    "SF"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-09-28",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 18,
-   "reason": "Keyword match: applied scientist. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-09-29"
   },
   {
    "id": "s-468b84e5-658",
@@ -5559,6 +5487,29 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-0bbb1835-5ae",
+   "company": "Boehringer Ingelheim",
+   "title": "Postdoctoral Research Fellow - Applied Biostatistics, Clinical Trial Simulation",
+   "url": "https://jobs.boehringer-ingelheim.com/job/Ridgefield,-CT-Post-Doctoral-Medical-Fellow-Applied-Biostatistics,-Clinical-Trial-Simulation-Unit/1372307233/?ats=successfactors",
+   "locations": [
+    "Remote in USA"
+   ],
+   "type": "fulltime",
+   "category": "Software",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-28",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 17,
+   "reason": "Keyword match: research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-28"
+  },
+  {
    "id": "s-c8f9b743-ca6",
    "company": "MIT Lincoln Laboratory",
    "title": "Summer Research Program Intern - Systems & Architectures, Group",
@@ -5725,27 +5676,6 @@
    "focus": "research",
    "score": 17,
    "reason": "Keyword match: research, ai, software engineer.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-25"
-  },
-  {
-   "id": "s-9d550a03-7d4",
-   "company": "IBM",
-   "title": "Research Scientist",
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149735",
-   "locations": [
-    "Chicago, IL"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [],
-   "sponsorship": "Other",
-   "posted": "2026-12-25",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 17,
-   "reason": "Keyword match: research scientist, research.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-25"
   },
@@ -8000,6 +7930,56 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-fba5a324-a48",
+   "company": "Genentech",
+   "title": "Applied AI for In Vivo Scientific Workflows Intern",
+   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248",
+   "locations": [
+    "South SF"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-28",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "s-28e7bf27-d47",
+   "company": "Fiery",
+   "title": "Software Engineer - Color, RIP & Imaging",
+   "url": "https://fiery.jobs.hr.cloud.sap/job/Fremont-Software-Engineer,-Color,-RIP-&-Imaging-CA-94555/1444833500/?ats=successfactors",
+   "locations": [
+    "Fremont, CA"
+   ],
+   "type": "fulltime",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-28",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: software engineer. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-28"
+  },
+  {
    "id": "s-898fe374-8d7",
    "company": "CLEAR",
    "title": "Conversational AI & Member Experience Intern",
@@ -9104,31 +9084,6 @@
    "first_seen": "2026-11-14"
   },
   {
-   "id": "s-dcad63ca-676",
-   "company": "Shield AI",
-   "title": "Software Engineer 1 New Grad",
-   "url": "https://jobs.ashbyhq.com/shield/7e0ae8a3-4872-431c-a04a-2f2b8988b527/application?embed=true",
-   "locations": [
-    "Washington, DC"
-   ],
-   "type": "fulltime",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-13",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-24"
-  },
-  {
    "id": "s-55e6b934-659",
    "company": "REGENT",
    "title": "Mission Software Engineering Intern",
@@ -9212,30 +9167,6 @@
    ],
    "type": "internship",
    "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-06",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-06"
-  },
-  {
-   "id": "s-e13a771d-0be",
-   "company": "Waymo",
-   "title": "Software Engineer Intern",
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
-   "locations": [
-    "SF"
-   ],
-   "type": "internship",
-   "category": "Software",
    "degrees": [
     "Master's",
     "PhD"
@@ -9639,6 +9570,81 @@
    "reason": "Keyword match: ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-b399880a-a93",
+   "company": "Xcimer Energy",
+   "title": "Computational and Software Engineering Intern",
+   "url": "https://jobs.lever.co/xcimer/fee9965c-8040-4614-8fd1-10bddfe3b911/apply",
+   "locations": [
+    "Denver, CO"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-09-11",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: software engineer. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "s-dd44e95b-73e",
+   "company": "Brevan Howard",
+   "title": "Summer Internship Program - Systematic Trading Technology Software Engineer",
+   "url": "https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading-Technology-Software-Engineer--New-York_JR101597",
+   "locations": [
+    "NYC"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-09-10",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: software engineer. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "s-3bf3d7c6-3d8",
+   "company": "Two Sigma",
+   "title": "Software Engineering Intern - Summer 2027",
+   "url": "https://twosigma.avature.net/careers/JobDetail/14016",
+   "locations": [
+    "NYC"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-09-08",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: software engineer. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-28"
   }
  ]
 }
