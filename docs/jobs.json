@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T18:50+00:00",
+ "generated_at": "2026-12-30T22:46+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
-  "internship": 325,
-  "fulltime": 75
+  "internship": 323,
+  "fulltime": 77
  },
  "source_errors": [
   "lever:mistral: HTTP Error 404: Not Found"
@@ -955,27 +955,6 @@
    "first_seen": "2026-09-25"
   },
   {
-   "id": "gh-databricks-8975456002",
-   "company": "Databricks",
-   "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
-   "locations": [
-    "New York City, New York; San Francisco, California"
-   ],
-   "type": "fulltime",
-   "category": "",
-   "degrees": [],
-   "sponsorship": "",
-   "posted": "2026-12-23",
-   "description": "Mission The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks. We help our customers design, build, and productionize first-of-its-kind AI applications, working at the intersection of software engineering, machine learning, data science, and applied AI. We collaborate closely with Research, Product, and Engineering to solve challenging technical problems and shape the future of the Databricks platform. As a new graduate joining AI FDE, you will be part of a cohort of early-career engineers developing the technical and professional capab",
-   "source": "greenhouse",
-   "focus": "research",
-   "score": 30,
-   "reason": "Keyword match: phd, research, agent, machine learning.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-24"
-  },
-  {
    "id": "s-80cca1b4-821",
    "company": "Viridien",
    "title": "Machine Learning Researcher - Seismic Foundation Models",
@@ -1475,12 +1454,12 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "gh-stripe-8328662",
+   "id": "gh-stripe-8328664",
    "company": "Stripe",
    "title": "PhD Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "locations": [
-    "San Francisco, New York City, Seattle"
+    "Toronto"
    ],
    "type": "internship",
    "category": "",
@@ -1493,7 +1472,7 @@
    "score": 28,
    "reason": "Keyword match: phd, large language, language model, research.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-28"
+   "first_seen": "2026-12-30"
   },
   {
    "id": "s-1f204319-dfd",
@@ -2282,29 +2261,6 @@
    "reason": "Keyword match: research scientist, research. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-12"
-  },
-  {
-   "id": "s-0311ac29-d2e",
-   "company": "TikTok",
-   "title": "Research Scientist Intern - Neural Graphics and World Models",
-   "url": "https://lifeattiktok.com/search/7667935738840090933",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-08-03",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 27,
-   "reason": "Keyword match: research scientist, research. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-05"
   },
   {
    "id": "s-ddf32c68-191",
@@ -4267,6 +4223,31 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-9a14fd93-fd3",
+   "company": "Loop",
+   "title": "AI Software Engineer New Grad",
+   "url": "https://ats.rippling.com/loop/jobs/a093ba53-8fd1-4b30-b44b-624e3c285e16",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "type": "fulltime",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-30",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 20,
+   "reason": "Keyword match: ai, software engineer. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-30"
+  },
+  {
    "id": "s-5cf23bbd-e52",
    "company": "State Street",
    "title": "Software Engineer/AI Engineering Technology Intern",
@@ -5003,6 +4984,27 @@
    "focus": "research",
    "score": 18,
    "reason": "Keyword match: applied scientist. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "gh-databricks-8975456002",
+   "company": "Databricks",
+   "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+   "locations": [
+    "New York City, New York; San Francisco, California"
+   ],
+   "type": "fulltime",
+   "category": "",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2026-12-23",
+   "description": "REQ ID CSQ228R108 Mission The AI Forward Deployed Engineering (AI FDE) team is a highly specialized customer-facing AI team at Databricks. We help our customers design, build, and productionize first-of-its-kind AI applications, working at the intersection of software engineering, machine learning, data science, and applied AI. We collaborate closely with Research, Product, and Engineering to solve challenging technical problems and shape the future of the Databricks platform. As a new graduate joining AI FDE, you will be part of a cohort of early-career engineers developing the technical and ",
+   "source": "greenhouse",
+   "focus": "engineering",
+   "score": 18,
+   "reason": "Keyword match: research, machine learning, artificial intelligence, generative ai.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-24"
   },
@@ -8024,31 +8026,6 @@
    "first_seen": "2026-12-27"
   },
   {
-   "id": "s-18fc0209-e9e",
-   "company": "Sephora",
-   "title": "Applied AI & Automation Intern",
-   "url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors",
-   "locations": [
-    "SF"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-26",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-26"
-  },
-  {
    "id": "s-53388657-087",
    "company": "Lam Research",
    "title": "Computational Software Engineer Intern",
@@ -8495,29 +8472,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "s-087352c6-493",
-   "company": "Genentech",
-   "title": "2027 Summer Intern - AI Biology & Translation",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999",
-   "locations": [
-    "South SF"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-16",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-16"
-  },
-  {
    "id": "s-57641c09-763",
    "company": "Multiply Labs",
    "title": "Software Engineer - Planning",
@@ -8785,6 +8739,30 @@
    "reason": "Keyword match: agent, software engineer.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-02"
+  },
+  {
+   "id": "s-71185ac4-908",
+   "company": "SpaceX",
+   "title": "AI Tutor – Humanities",
+   "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8946343002",
+   "locations": [
+    "Remote in USA"
+   ],
+   "type": "fulltime",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Bachelor's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-01",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-30"
   },
   {
    "id": "s-e6ec9ed0-2c4",
@@ -9644,6 +9622,29 @@
    "reason": "Keyword match: ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-29"
+  },
+  {
+   "id": "s-254d1c36-2e4",
+   "company": "ByteDance",
+   "title": "AI Perception Intern - Pico",
+   "url": "https://jobs.bytedance.com/en/position/7665457718334425349/detail",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-08-03",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-30"
   }
  ]
 }
