@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T22:46+00:00",
+ "generated_at": "2026-12-31T18:45+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
-  "internship": 323,
-  "fulltime": 77
+  "internship": 322,
+  "fulltime": 78
  },
  "source_errors": [
   "lever:mistral: HTTP Error 404: Not Found"
@@ -474,6 +474,30 @@
    "reason": "Keyword match: research scientist, llm, research. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "s-c0a73649-705",
+   "company": "Microsoft",
+   "title": "Research Intern - Large Language Model Foundations",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-31",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 34,
+   "reason": "Keyword match: large language, language model, research. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-31"
   },
   {
    "id": "gh-pinterest-8140140",
@@ -1454,12 +1478,12 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "gh-stripe-8328664",
+   "id": "gh-stripe-8328662",
    "company": "Stripe",
    "title": "PhD Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
    "locations": [
-    "Toronto"
+    "San Francisco, New York City, Seattle"
    ],
    "type": "internship",
    "category": "",
@@ -1472,7 +1496,7 @@
    "score": 28,
    "reason": "Keyword match: phd, large language, language model, research.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-30"
+   "first_seen": "2026-12-31"
   },
   {
    "id": "s-1f204319-dfd",
@@ -2722,32 +2746,6 @@
    "reason": "Keyword match: nlp, machine learning. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-11-06"
-  },
-  {
-   "id": "s-f9299641-0ce",
-   "company": "JP Morgan Chase",
-   "title": "Machine Learning Summer Associate Intern - NLP",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801790",
-   "locations": [
-    "Palo Alto, CA",
-    "Seattle, WA",
-    "NYC"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-20",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 24,
-   "reason": "Keyword match: nlp, machine learning. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-24"
   },
   {
    "id": "s-c63e2992-9d5",
@@ -4248,32 +4246,6 @@
    "first_seen": "2026-12-30"
   },
   {
-   "id": "s-5cf23bbd-e52",
-   "company": "State Street",
-   "title": "Software Engineer/AI Engineering Technology Intern",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
-   "locations": [
-    "Boston, MA",
-    "Quincy, MA"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Bachelor's",
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-21",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 20,
-   "reason": "Keyword match: ai, software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-21"
-  },
-  {
    "id": "s-68ceae78-92a",
    "company": "Kira Learning",
    "title": "AI Research Engineer Intern - Summer",
@@ -5208,12 +5180,12 @@
    "first_seen": "2026-11-14"
   },
   {
-   "id": "gh-stripe-8333122",
+   "id": "gh-stripe-8333074",
    "company": "Stripe",
    "title": "Master's Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+   "url": "https://stripe.com/jobs/search?gh_jid=8333074",
    "locations": [
-    "Toronto"
+    "San Francisco, New York City, Seattle"
    ],
    "type": "internship",
    "category": "",
@@ -5226,7 +5198,7 @@
    "score": 18,
    "reason": "Keyword match: large language, language model, research, machine learning.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-28"
+   "first_seen": "2026-12-31"
   },
   {
    "id": "s-31aa4212-623",
@@ -7929,6 +7901,30 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-3784850e-372",
+   "company": "SpaceX",
+   "title": "AI Tutor – Math",
+   "url": "https://job-boards.greenhouse.io/spacexglobal/jobs/8966546002",
+   "locations": [
+    "Remote in UK"
+   ],
+   "type": "fulltime",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-31",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "s-fba5a324-a48",
    "company": "Genentech",
    "title": "Applied AI for In Vivo Scientific Workflows Intern",
@@ -9084,30 +9080,6 @@
    "first_seen": "2026-11-06"
   },
   {
-   "id": "s-d6943265-b3d",
-   "company": "JP Morgan Chase",
-   "title": "Quant AI Associate Intern",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803936",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-10-26",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-10-27"
-  },
-  {
    "id": "s-b1897deb-37b",
    "company": "Simbe Robotics",
    "title": "Computer Vision / Applied AI Intern",
@@ -9645,6 +9617,31 @@
    "reason": "Keyword match: ai. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-30"
+  },
+  {
+   "id": "s-7e5feb76-9fe",
+   "company": "PDT Partners",
+   "title": "Software Engineer Intern",
+   "url": "https://job-boards.greenhouse.io/pdtpartners/jobs/8077685",
+   "locations": [
+    "NYC"
+   ],
+   "type": "internship",
+   "category": "Software",
+   "degrees": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-07-24",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: software engineer. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2026-12-31"
   }
  ]
 }
