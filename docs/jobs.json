@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T18:45+00:00",
+ "generated_at": "2027-01-01T18:52+00:00",
  "candidate": "Liwen (Cynthia) Du",
  "counts": {
   "internship": 322,
@@ -1478,12 +1478,12 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "gh-stripe-8328662",
+   "id": "gh-stripe-8328664",
    "company": "Stripe",
    "title": "PhD Machine Learning Engineer, Intern",
-   "url": "https://stripe.com/jobs/search?gh_jid=8328662",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328664",
    "locations": [
-    "San Francisco, New York City, Seattle"
+    "Toronto"
    ],
    "type": "internship",
    "category": "",
@@ -1496,7 +1496,7 @@
    "score": 28,
    "reason": "Keyword match: phd, large language, language model, research.",
    "ranked_by": "keywords",
-   "first_seen": "2026-12-31"
+   "first_seen": "2027-01-01"
   },
   {
    "id": "s-1f204319-dfd",
@@ -2871,29 +2871,6 @@
    "first_seen": "2026-11-22"
   },
   {
-   "id": "s-7ecc58ea-032",
-   "company": "Roblox",
-   "title": "Data Scientist – PhD Early Career - Safety",
-   "url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
-   "locations": [
-    "San Mateo, CA"
-   ],
-   "type": "fulltime",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-16",
-   "description": "",
-   "source": "simplify",
-   "focus": "research",
-   "score": 23,
-   "reason": "Keyword match: phd, safety. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-17"
-  },
-  {
    "id": "s-3aceb4c9-14a",
    "company": "Toyota Research Institute",
    "title": "Automated Driving Advanced Development Intern - Machine Learning Research",
@@ -3122,6 +3099,29 @@
    "reason": "Keyword match: phd, llm, nlp, research.",
    "ranked_by": "keywords",
    "first_seen": "2026-09-25"
+  },
+  {
+   "id": "s-4ffc06ee-80d",
+   "company": "Samsung Research America",
+   "title": "Summer Intern - AI Wireless Research",
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002",
+   "locations": [
+    "Plano, TX"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-31",
+   "description": "",
+   "source": "simplify",
+   "focus": "research",
+   "score": 22,
+   "reason": "Keyword match: research, ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2027-01-01"
   },
   {
    "id": "s-cd720946-63c",
@@ -7901,6 +7901,31 @@
    "first_seen": "2026-09-25"
   },
   {
+   "id": "s-c117fef7-3e9",
+   "company": "IBM",
+   "title": "AI Native Hardware & Software Codesign Intern",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488",
+   "locations": [
+    "San Jose, CA",
+    "Yorktown Heights, NY"
+   ],
+   "type": "internship",
+   "category": "AI/ML/Data",
+   "degrees": [
+    "Master's",
+    "PhD"
+   ],
+   "sponsorship": "Other",
+   "posted": "2026-12-31",
+   "description": "",
+   "source": "simplify",
+   "focus": "engineering",
+   "score": 15,
+   "reason": "Keyword match: ai. PhD listed as eligible.",
+   "ranked_by": "keywords",
+   "first_seen": "2027-01-01"
+  },
+  {
    "id": "s-3784850e-372",
    "company": "SpaceX",
    "title": "AI Tutor – Math",
@@ -8265,29 +8290,6 @@
    "description": "",
    "source": "simplify",
    "focus": "research",
-   "score": 15,
-   "reason": "Keyword match: ai. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-12-19"
-  },
-  {
-   "id": "s-c0cbdd1a-a4c",
-   "company": "Genentech",
-   "title": "Summer Intern: AI for Biology and Translation",
-   "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-for-Biology-and-Translation--AIBT-_202612-132770",
-   "locations": [
-    "SF"
-   ],
-   "type": "internship",
-   "category": "AI/ML/Data",
-   "degrees": [
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-12-18",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
    "score": 15,
    "reason": "Keyword match: ai. PhD listed as eligible.",
    "ranked_by": "keywords",
@@ -8982,30 +8984,6 @@
    "first_seen": "2026-11-18"
   },
   {
-   "id": "s-55e6b934-659",
-   "company": "REGENT",
-   "title": "Mission Software Engineering Intern",
-   "url": "https://jobs.ashbyhq.com/regent/1da518a0-9030-48d1-a58c-15d1f88f0eaa/application?embed=true",
-   "locations": [
-    "North Kingstown, RI"
-   ],
-   "type": "internship",
-   "category": "Software",
-   "degrees": [
-    "Master's",
-    "PhD"
-   ],
-   "sponsorship": "Other",
-   "posted": "2026-11-10",
-   "description": "",
-   "source": "simplify",
-   "focus": "engineering",
-   "score": 15,
-   "reason": "Keyword match: software engineer. PhD listed as eligible.",
-   "ranked_by": "keywords",
-   "first_seen": "2026-11-10"
-  },
-  {
    "id": "s-c924f746-7ad",
    "company": "Zoox",
    "title": "Software Engineer Intern - Software Systems",
@@ -9642,6 +9620,27 @@
    "reason": "Keyword match: software engineer. PhD listed as eligible.",
    "ranked_by": "keywords",
    "first_seen": "2026-12-31"
+  },
+  {
+   "id": "gh-scaleai-4565834005",
+   "company": "Scale AI",
+   "title": "Legal Fellow - Human Frontier Collective",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4565834005",
+   "locations": [
+    "Canada; United Kingdom; United States"
+   ],
+   "type": "fulltime",
+   "category": "",
+   "degrees": [],
+   "sponsorship": "",
+   "posted": "2025-10-09",
+   "description": "The Human Frontier Collective (HFC) ’s mission is to bring the world's best minds to shape the future of AI – because the future of AI depends not only on powerful models, but on the people who teach them to think. We bring together researchers, academics, and domain leaders across 70+ fields – over 90% of members hold doctorates – to shape how frontier AI systems are built, evaluated, and governed. HFC members have since co-authored published work including SciPredict , PropensityBench , and Professional Reasoning Benchmark . Why join the HFC HFC centers on three core pillars: the network its",
+   "source": "greenhouse",
+   "focus": "research",
+   "score": 15,
+   "reason": "Keyword match: llm, research, researcher, alignment.",
+   "ranked_by": "keywords",
+   "first_seen": "2027-01-01"
   }
  ]
 }
